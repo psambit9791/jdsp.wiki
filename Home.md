@@ -19,14 +19,16 @@ This Wiki provides a guideline on using the different tools available in the lib
 
 ### Table of Contents
 
-- [Filter](#filter)  
+- Filter
   + [Frequency-based Filter](#ffilter)  
   + [Kernel-based Filter](#kfilter)  
-- [Transform](#transform)  
+- Transform  
   + [Fourier](#fourier)  
   + [Hilbert](#hilbert)  
-- [Signal](#signal)  
+- Signal
   + [Generate](#generate)  
   + [Smooth](#smooth)
   + [Detrend](#detrend)  
-  + [Decimate](#decimate)  
+  + [Decimate](#decimate)
+- [Utilities](#utilities)
+- [Plotting](#plotting)
