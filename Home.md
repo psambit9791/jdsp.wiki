@@ -20,16 +20,16 @@ This Wiki provides a guideline on using the different tools available in the lib
 ### Table of Contents
 
 - Filter
-  + [Frequency-based Filter](#ffilter)  
-  + [Kernel-based Filter](#kfilter)  
+  + [Frequency-based Filter](https://github.com/psambit9791/jDSP/wiki/Frequency-Based-Filter)  
+  + [Kernel-based Filter](https://github.com/psambit9791/jDSP/wiki/Kernel-Based-Filter)  
 - Signal
-  + [Convolution/Cross-Correlation](#convcrorr)
-  + [Detrend](#detrend)  
-  + [Smooth](#smooth)
-  + [Decimate](#decimate)
-  + [Generate](#generate)
+  + [Convolution/Cross-Correlation](https://github.com/psambit9791/jDSP/wiki/Convolution-&-Cross-Correlation)
+  + [Detrend](https://github.com/psambit9791/jDSP/wiki/Detrend)  
+  + [Smooth](https://github.com/psambit9791/jDSP/wiki/Smooth)
+  + [Decimate](https://github.com/psambit9791/jDSP/wiki/Decimate)
+  + [Generate](https://github.com/psambit9791/jDSP/wiki/Generate)
 - Transform  
-  + [Fourier](#fourier)  
-  + [Hilbert](#hilbert)  
-- [Utilities](#utilities)
-- [Plotting](#plotting)
+  + [Fourier](https://github.com/psambit9791/jDSP/wiki/Fourier-Transforms)  
+  + [Hilbert](https://github.com/psambit9791/jDSP/wiki/Hilbert-Transform)  
+- [Utilities](https://github.com/psambit9791/jDSP/wiki/Utilities)
+- [Plotting](https://github.com/psambit9791/jDSP/wiki/Plotting)
