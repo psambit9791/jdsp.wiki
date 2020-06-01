@@ -22,13 +22,14 @@ This Wiki provides a guideline on using the different tools available in the lib
 - Filter
   + [Frequency-based Filter](#ffilter)  
   + [Kernel-based Filter](#kfilter)  
+- Signal
+  + [Convolution/Cross-Correlation] (#convcrorr)
+  + [Detrend](#detrend)  
+  + [Smooth](#smooth)
+  + [Decimate](#decimate)
+  + [Generate](#generate)
 - Transform  
   + [Fourier](#fourier)  
   + [Hilbert](#hilbert)  
-- Signal
-  + [Generate](#generate)  
-  + [Smooth](#smooth)
-  + [Detrend](#detrend)  
-  + [Decimate](#decimate)
 - [Utilities](#utilities)
 - [Plotting](#plotting)
