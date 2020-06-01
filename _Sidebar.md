@@ -3,16 +3,16 @@
 * [Home](https://github.com/psambit9791/jDSP/wiki)
 
 * **Filters**
-  - [Frequency-Based Filters](https://github.com/psambit9791/jDSP/wiki)
-  - [Kernel-Based Filter](https://github.com/psambit9791/jDSP/wiki)
+  - [Frequency-Based Filters](https://github.com/psambit9791/jDSP/wiki/Frequency-Based-Filter)
+  - [Kernel-Based Filter](https://github.com/psambit9791/jDSP/wiki/Kernel-Based-Filter)
 * **Signals**
-  - [Convolution/Cross-Correlation](https://github.com/psambit9791/jDSP/wiki)
-  - [Detrend](https://github.com/psambit9791/jDSP/wiki)
-  - [Smooth](https://github.com/psambit9791/jDSP/wiki)
-  - [Decimate](https://github.com/psambit9791/jDSP/wiki)
-  - [Generate](https://github.com/psambit9791/jDSP/wiki)
+  - [Convolution/Cross-Correlation](https://github.com/psambit9791/jDSP/wiki/Convolution-&-Cross-Correlation)
+  - [Detrend](https://github.com/psambit9791/jDSP/wiki/Detrend)
+  - [Smooth](https://github.com/psambit9791/jDSP/wiki/Smooth)
+  - [Decimate](https://github.com/psambit9791/jDSP/wiki/Decimate)
+  - [Generate](https://github.com/psambit9791/jDSP/wiki/Generate)
 * **Transformations**
-  - [Fourier Transforms](https://github.com/psambit9791/jDSP/wiki)
-  - [Hilbert Transform](https://github.com/psambit9791/jDSP/wiki)
-* [**Utilities**](https://github.com/psambit9791/jDSP/wiki)
-* [**Plotting**](https://github.com/psambit9791/jDSP/wiki)
+  - [Fourier Transforms](https://github.com/psambit9791/jDSP/wiki/Fourier-Transforms)
+  - [Hilbert Transform](https://github.com/psambit9791/jDSP/wiki/Hilbert-Transform)
+* [**Utilities**](https://github.com/psambit9791/jDSP/wiki/Utilities)
+* [**Plotting**](https://github.com/psambit9791/jDSP/wiki/Plotting)
