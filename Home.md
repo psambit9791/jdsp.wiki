@@ -15,6 +15,10 @@ This Wiki provides a guideline on using the different tools available in the lib
 2. **Transform** ⇨ Expands on transforms like Fourier and Hilbert
 3. **Signal** ⇨ Expands on different processes on the signal like smoothing, detrending etc.
 
+### Two other sections are also included which are utilities:
+1. **Utility** ⇨ Provides methods like *arange()*, *linspace()*, *concatenate()*, *split()* etc
+2. **Plotting** ⇨ Provides a tool to plot signals against time using a line plot
+
 <br/><br/>
 
 ### Table of Contents
