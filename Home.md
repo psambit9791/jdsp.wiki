@@ -23,7 +23,7 @@ This Wiki provides a guideline on using the different tools available in the lib
   + [Frequency-based Filter](#ffilter)  
   + [Kernel-based Filter](#kfilter)  
 - Signal
-  + [Convolution/Cross-Correlation] (#convcrorr)
+  + [Convolution/Cross-Correlation](#convcrorr)
   + [Detrend](#detrend)  
   + [Smooth](#smooth)
   + [Decimate](#decimate)
