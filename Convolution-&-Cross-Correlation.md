@@ -1,4 +1,4 @@
-#### Convolution
+## Convolution
 
 Convolution works in 3 modes:
 1. **Full**: This returns the convolution at each point of overlap between kernel and signal.
@@ -25,7 +25,7 @@ double[] out = con.convolve("full");
 
 <br/>
 
-#### Cross-Correlation
+## Cross-Correlation
 
 Works in the exact same way as convolve.
  
