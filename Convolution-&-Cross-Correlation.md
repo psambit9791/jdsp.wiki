@@ -18,7 +18,7 @@ The parameters for this filter are as follows:
 ```
 String mode = "full"; //Can be "valid", "same"
 Convolution con = new Convolution(signal, kernel);
-double[] out = con.convolve("full");
+double[] out = con.convolve(mode);
 ```  
 
 ###### Output: [2, 14, 26, 18, 37, 16, 49, 39, 36, 27,  0]
@@ -42,7 +42,7 @@ The parameters for this filter are as follows:
 ```
 String mode = "full"; //Can be "valid", "same"
 CrossCorrelation cc = new CrossCorrelation(signal, kernel);
-double[] out = cc.cross_correlate("full");
+double[] out = cc.cross_correlate(mode);
 ```  
 
 ###### Output: [6, 26, 14, 38, 15, 40, 43, 37, 36,  9,  0]
