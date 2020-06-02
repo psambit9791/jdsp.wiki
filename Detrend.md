@@ -1,5 +1,3 @@
-## Detrend
-
 Detrend aims to remove the trend in the input signal. It operates in 3 modes:
 1. _Constant_: Removes only the mean of the signal
 2. _Linear_: Finds the linear trend in the signal and removes it.
