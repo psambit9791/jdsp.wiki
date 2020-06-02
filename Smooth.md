@@ -20,7 +20,7 @@ The parameters for this filter are as follows:
 ```
 String mode = "rectangular";
 int wsize = 11;
-Smooth s1 = new Smooth(this.signal, 11, mode);
+Smooth s1 = new Smooth(signal, wsize, mode);
 double[] out = s1.smoothSignal();
 ```  
 
@@ -34,6 +34,6 @@ The parameters for this filter are as follows:
 ```
 String mode = "triangular";
 int wsize = 11;
-Smooth s1 = new Smooth(this.signal, 11, mode);
+Smooth s1 = new Smooth(signal, wsize, mode);
 double[] out = s1.smoothSignal();
 ```  
