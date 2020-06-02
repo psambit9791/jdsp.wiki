@@ -1,1 +1,6 @@
-Coming soon...
+## Discrete Fourier Transform
+
+
+
+
+## Inverse Discrete Fourier Transform
