@@ -8,6 +8,7 @@ All the signals generated here have a **sampling frequency** of **100Hz** and **
 #### Sine Wave
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/sine.png|alt=sine]]
 
+###### Code
 ```
 int Fs = 100;
 Generate gp = new Generate(Fs);
@@ -19,6 +20,7 @@ double[] out = gp.generateSineWave(f1);
 #### Cosine Wave
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/cosine.png|alt=cosine]]
 
+###### Code
 ```
 int Fs = 100;
 Generate gp = new Generate(Fs);
@@ -29,6 +31,7 @@ double[] out = gp.generateCosineWave(f1);
 #### Square Wave
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/square.png|alt=square]]
 
+###### Code
 ```
 int Fs = 100;
 Generate gp = new Generate(Fs);
