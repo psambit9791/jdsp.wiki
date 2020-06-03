@@ -37,7 +37,6 @@ boolean onlyPositive = false;
 double[] out = fft.returnAbsolute(onlyPositive); //Full Absolute
 ```
 
-
 ```
 boolean onlyPositive = false;
 double[] out = fft.returnFull(onlyPositive); //Full Complex
