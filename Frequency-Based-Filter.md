@@ -1,5 +1,3 @@
-# Frequency-Based Filter
-
 #### This library provides 3 kinds of frequency-based filters.
 1. _Butterworth Filter_
 2. _Chebyshev Filter (Type I and Type II)_
