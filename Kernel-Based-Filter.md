@@ -1,5 +1,3 @@
-# Kernel-Based Filter
-
 #### This library provides 3 kinds of kernel-based filters.
 1. _Median Filter_
 2. _Savitzky–Golay Filter_
