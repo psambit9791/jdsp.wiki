@@ -2,9 +2,7 @@
 
 **DISCLAIMER: This Wiki is still under development**
 
-<br/><br/>
-
-[[https://github.com/psambit9791/jDSP/blob/master/res/img/jDSP-Logo-NoText.png|alt=jDSP]]
+[[https://github.com/psambit9791/jDSP/blob/master/res/img/jDSP-Logo.png|alt=jdsp]]
 
 This Wiki provides a guideline on using the different tools available in the library and also, focuses on specific use cases where such tools might be required. This library was created because while working on many Android apps, I realised that, receiving data from external devices on the phone was not enough and it was often important (specially devices which are not always guaranteed to be connected to the internet) to process the incoming signals on the phone itself.
 
@@ -15,7 +13,7 @@ This Wiki provides a guideline on using the different tools available in the lib
 2. **Transform** ⇨ Expands on transforms like Fourier and Hilbert
 3. **Signal** ⇨ Expands on different processes on the signal like smoothing, detrending etc.
 
-### Two other sections are also included which are utilities:
+#### Two other sections are also included which are utilities:
 1. **Utility** ⇨ Provides methods like *arange()*, *linspace()*, *concatenate()*, *split()* etc
 2. **Plotting** ⇨ Provides a tool to plot signals against time using a line plot
 
