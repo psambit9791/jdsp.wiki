@@ -13,7 +13,7 @@ This step basically creates a LinePlot object and initialises an empty chart wit
 
 ###### Code
 ```
-LinePlot fig = new LinePlot(600, 500, "Sample Figure", "Time", "Signal");
+Plotting fig = new Plotting(600, 500, "Sample Figure", "Time", "Signal");
 fig.initialise_plot();
 ```
 
