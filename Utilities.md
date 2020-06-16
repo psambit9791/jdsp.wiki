@@ -89,9 +89,7 @@ double[][] out = UtilMethods.pseudoInverse(matrix);
 
 <br/>
 
-### Split Arrays By Index
-
-###### Padding Signal
+### Padding Signal
 
 Works in 5 modes:
 1. Reflect
@@ -100,6 +98,7 @@ Works in 5 modes:
 4. Mirror
 5. Wrap
 
+###### Code
 ```
 double[] signal = {2, 8, 0, 4, 1, 9, 9, 0};
 double[] reflect = UtilMethods.padSignal(signal, "reflect");
