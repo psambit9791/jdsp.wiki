@@ -89,7 +89,7 @@ double[][] out = UtilMethods.pseudoInverse(matrix);
 
 <br/>
 
-### Padding Signal
+### Padding Array
 
 Works in 5 modes:
 1. Reflect
