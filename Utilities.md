@@ -54,8 +54,8 @@ double[] out = UtilMethods.reverse(arr);
 
 ###### Code
 ```
-double[] arr1 = {1.0, 2.0, 3.0, 4.0, 5.0, 6.0}; //Can be int[]
-double[] arr2 = {1.0, 2.0, 3.0, 4.0, 5.0, 6.0}; //Can be int[]
+double[] arr1 = {1.0, 2.0}; //Can be int[]
+double[] arr2 = {3.0, 4.0, 5.0, 6.0}; //Can be int[]
 
 double[] out = UtilMethods.concatenateArray(arr1, arr2);
 ```
