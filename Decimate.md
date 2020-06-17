@@ -16,8 +16,9 @@ The parameters for this filter are as follows:
 ###### Code
 ```
 int Fs = 100;
+int factor = 5;
 Decimate d = new Decimate(signal, Fs, false);
-double[] out = d1.detrendSignal();
+double[] out = d.decimate(factor);
 ```  
 
 #### Zero Phase Shift
@@ -31,6 +32,7 @@ The parameters for this filter are as follows:
 ###### Code
 ```
 int Fs = 100;
+int factor = 5;
 Decimate d = new Decimate(signal, Fs);
-double[] out = d1.detrendSignal();
+double[] out = d.decimate(factor);
 ```  
