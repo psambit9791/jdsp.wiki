@@ -6,10 +6,10 @@
   - [Frequency-Based Filters](https://github.com/psambit9791/jDSP/wiki/Frequency-Based-Filter)
   - [Kernel-Based Filter](https://github.com/psambit9791/jDSP/wiki/Kernel-Based-Filter)
 * **Signals**
-  - [Convolution/Cross-Correlation](https://github.com/psambit9791/jDSP/wiki/Convolution-&-Cross-Correlation)
   - [Detrend](https://github.com/psambit9791/jDSP/wiki/Detrend)
   - [Smooth](https://github.com/psambit9791/jDSP/wiki/Smooth)
   - [Decimate](https://github.com/psambit9791/jDSP/wiki/Decimate)
+  - [Convolution/Cross-Correlation](https://github.com/psambit9791/jDSP/wiki/Convolution-&-Cross-Correlation)
   - [Generate](https://github.com/psambit9791/jDSP/wiki/Generate)
 * **Transformations**
   - [Fourier Transforms](https://github.com/psambit9791/jDSP/wiki/Fourier-Transforms)
