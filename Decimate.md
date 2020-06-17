@@ -17,7 +17,8 @@ The parameters for this filter are as follows:
 ```
 int Fs = 100;
 int factor = 5;
-Decimate d = new Decimate(signal, Fs, false);
+boolean zero = false;
+Decimate d = new Decimate(signal, Fs, zero);
 double[] out = d.decimate(factor);
 ```  
 
@@ -33,6 +34,7 @@ The parameters for this filter are as follows:
 ```
 int Fs = 100;
 int factor = 5;
-Decimate d = new Decimate(signal, Fs);
+boolean zero = true;
+Decimate d = new Decimate(signal, Fs, zero);
 double[] out = d.decimate(factor);
 ```  
