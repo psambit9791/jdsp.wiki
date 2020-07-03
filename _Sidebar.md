@@ -14,5 +14,8 @@
 * **Transformations**
   - [Fourier Transforms](https://github.com/psambit9791/jDSP/wiki/Fourier-Transforms)
   - [Hilbert Transform](https://github.com/psambit9791/jDSP/wiki/Hilbert-Transform)
+* **Peak Detection**
+  - [Peak/Trough Detection and Filtering]
+  - [Spike Detection and Filtering]
 * [**Utilities**](https://github.com/psambit9791/jDSP/wiki/Utilities)
 * [**Plotting**](https://github.com/psambit9791/jDSP/wiki/Plotting)
