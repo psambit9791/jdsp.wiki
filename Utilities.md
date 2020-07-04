@@ -163,3 +163,103 @@ double out = UtilMethods.modulo(divisor, dividend);
 ```
 
 ###### Output: 2
+<br/>
+
+
+### Rescale
+Scales the input array between the new limits provided in the arguments
+
+###### Code
+```
+double[] arr1 = {12, 14, 15, 15, 16};
+double[] out1 = UtilMethods.rescale(arr1, 10, 20);
+```
+
+###### Output: [10, 15, 17.5, 17.5, 20]
+<br/>
+
+
+### Standardize
+Standardizes the input array between the range 0 and 1
+
+###### Code
+```
+double[] arr1 = {12, 14, 15, 15, 16};
+double[] out1 = UtilMethods.standardize(arr1);
+```
+
+###### Output: [0, 0.5, 0.75, 0.75, 1]
+<br/>
+
+
+### Normalize
+Normalizes the input array with the mean and standard deviation
+
+###### Code
+```
+double[] arr1 = {12, 14, 15, 15, 16};
+double[] out1 = UtilMethods.normalize(arr1);
+```
+
+###### Output: [-1.583, -0.264, 0.396, 0.396, 1.055]
+<br/>
+
+
+### Zero-Center
+Zero-Centres the input array
+
+###### Code
+```
+double[] arr1 = {12, 14, 15, 15, 16};
+double[] out1 = UtilMethods.zeroCenter(arr1);
+```
+
+###### Output: [-2.4, -0.4, 0.6, 0.6, 1.6]
+<br/>
+
+
+### Almost Equals
+Check if 2 double[] arrays are almost equals
+
+###### Code
+```
+double[] test1 = {1.23320, 1.23321};
+double[] test2 = {1.23310, 1.23320};
+boolean test = UtilMethods.almostEquals(test1[0], test1[1], 0.0001);
+```
+
+###### Output: True
+<br/>
+
+
+### Convert To Primitive
+Converts ArrayList in <Double> or <Integer> to double[] or int[] respectively
+###### Code
+```
+ArrayList<Integer> integers = new ArrayList<Integer>(Arrays.asList(1, 2, 3, 4, 5));double[] test2 = {1.23310, 1.23320};
+ArrayList<Double> numbers = new ArrayList<Double>(Arrays.asList(1.1, 2.22, 3.3, 4.4, 5.55));
+
+int[] out1 = UtilMethods.convertToPrimitiveInt(integers);
+double[] out2 = UtilMethods.convertToPrimitiveDouble(numbers);
+```
+
+###### Output: 
+[1, 2, 3, 4, 5]
+[1.1, 2.22, 3.3, 4.4, 5.55]
+<br/>
+
+
+### Convert To Primitive
+Converts ArrayList in <Double> or <Integer> to double[] or int[] respectively
+###### Code
+```
+ArrayList<Integer> integers = new ArrayList<Integer>(Arrays.asList(1, 2, 3, 4, 5));double[] test2 = {1.23310, 1.23320};
+ArrayList<Double> numbers = new ArrayList<Double>(Arrays.asList(1.1, 2.22, 3.3, 4.4, 5.55));
+
+int[] out1 = UtilMethods.convertToPrimitiveInt(integers);
+double[] out2 = UtilMethods.convertToPrimitiveDouble(numbers);
+```
+
+###### Output: 
+[1, 2, 3, 4, 5]
+[1.1, 2.22, 3.3, 4.4, 5.55]
