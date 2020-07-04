@@ -245,26 +245,8 @@ double[] out2 = UtilMethods.convertToPrimitiveDouble(numbers);
 ```
 
 ###### Output: 
-[1, 2, 3, 4, 5]
-[1.1, 2.22, 3.3, 4.4, 5.55]
-<br/>
-
-
-### Convert To Primitive
-Converts ArrayList in <Double> or <Integer> to double[] or int[] respectively
-
-###### Code
-```
-ArrayList<Integer> integers = new ArrayList<Integer>(Arrays.asList(1, 2, 3, 4, 5));double[] test2 = {1.23310, 1.23320};
-ArrayList<Double> numbers = new ArrayList<Double>(Arrays.asList(1.1, 2.22, 3.3, 4.4, 5.55));
-
-int[] out1 = UtilMethods.convertToPrimitiveInt(integers);
-double[] out2 = UtilMethods.convertToPrimitiveDouble(numbers);
-```
-
-###### Output: 
-[1, 2, 3, 4, 5]
-[1.1, 2.22, 3.3, 4.4, 5.55]
+###### [1, 2, 3, 4, 5]
+###### [1.1, 2.22, 3.3, 4.4, 5.55]
 <br/>
 
 
@@ -284,9 +266,9 @@ int[] sortedIndices = UtilMethods.argsort(test1, true)
 ```
 
 ###### Output: 
-Min Indices: 0, 6
-Max Indices: 5, 7
-sortedIndices: [2, 0, 5, 3, 1, 4]
+###### Min Indices: 0, 6
+###### Max Indices: 5, 7
+###### sortedIndices: [2, 0, 5, 3, 1, 4]
 <br/>
 
 
