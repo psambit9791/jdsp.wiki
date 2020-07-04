@@ -26,8 +26,12 @@ The first step of peak detection is to identify all the peaks in the signal. Fil
 ###### CODE
 ```
 FindPeak fp = new FindPeak(this.highResSignal);
+
 PeakObject out = fp.detect_peaks();
-int[] peaks = out..getPeaks();
+int[] peaks = out.getPeaks();
+
+PeakObject out2 = fp.detect_troughs();
+int[] troughs = out2.getPeaks();
 ```
 
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/peaks_all.png|alt=peaks]]
