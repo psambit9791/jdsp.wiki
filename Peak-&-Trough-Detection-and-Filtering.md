@@ -19,7 +19,7 @@ double[] ecgSignal = sObj.smoothSignal("same");
 
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/signal.png|alt=signal]]
 
-## Peak Detection
+## Peak & Trough Detection
 
 The first step of peak detection is to identify all the peaks in the signal. Filtering can only be done on the identified peaks.
 
