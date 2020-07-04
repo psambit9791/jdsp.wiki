@@ -234,6 +234,7 @@ boolean test = UtilMethods.almostEquals(test1[0], test1[1], 0.0001);
 
 ### Convert To Primitive
 Converts ArrayList in <Double> or <Integer> to double[] or int[] respectively
+
 ###### Code
 ```
 ArrayList<Integer> integers = new ArrayList<Integer>(Arrays.asList(1, 2, 3, 4, 5));double[] test2 = {1.23310, 1.23320};
@@ -251,6 +252,7 @@ double[] out2 = UtilMethods.convertToPrimitiveDouble(numbers);
 
 ### Convert To Primitive
 Converts ArrayList in <Double> or <Integer> to double[] or int[] respectively
+
 ###### Code
 ```
 ArrayList<Integer> integers = new ArrayList<Integer>(Arrays.asList(1, 2, 3, 4, 5));double[] test2 = {1.23310, 1.23320};
@@ -263,3 +265,35 @@ double[] out2 = UtilMethods.convertToPrimitiveDouble(numbers);
 ###### Output: 
 [1, 2, 3, 4, 5]
 [1.1, 2.22, 3.3, 4.4, 5.55]
+<br/>
+
+
+### Argument Operations
+Provides functions like argmin(), argmax() and argsort().
+
+###### Code
+```
+double[] arr = {1, 2, 5, 3, 4, 6, 1, 6};
+int min1 = UtilMethods.argmin(arr, false); //Returns the last occurrence index if more than 1 min value
+int min2 = UtilMethods.argmin(arr, true); //Returns the first occurrence index if more than 1 min value
+int max1 = UtilMethods.argmin(arr, false); //Returns the last occurrence index if more than 1 max value
+int max2 = UtilMethods.argmin(arr, true); //Returns the first occurrence index if more than 1 max value
+
+double[] test1 = {1.23, 4.55, -1.33, 2.45, 6.78, 1.29};
+int[] sortedIndices = UtilMethods.argsort(test1, true)
+```
+
+###### Output: 
+Min Indices: 0, 6
+Max Indices: 5, 7
+sortedIndices: [2, 0, 5, 3, 1, 4]
+<br/>
+
+
+### ECG Signal
+Returns an electrocardiogram as an example for a 1-D signal.
+
+###### Code
+```
+double[] data = UtilMethods.electrocardiogram();
+```
