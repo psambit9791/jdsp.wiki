@@ -22,7 +22,7 @@ double[] ecgSignal = sObj.smoothSignal("same");
 
 ## Spike Detection
 
-The first step of peak detection is to identify all the peaks in the signal. Filtering can only be done on the identified peaks.
+The first step of spike detection is to identify all the peaks in the signal and along with that map out all the neighbouring troughs for each peak.
 
 ###### Code
 ```
@@ -61,5 +61,51 @@ outMinSpike: [0.278, 0.107, 0.598, 0.003, 0.165, 0.08 , 0.629, 0.016, 0.215,
                 0.826, 0.003, 0.001, 0.002]
 ```
 
-<br/>
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/spikes_all.png|alt=spikes]]
+<br/>
+
+## Spike Filtering
+
+Spike Filtering can be done using thresholds on the existing properties.
+
+#### Left & Right Height Filter
+
+[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/filtered_spike_1.png|alt=fspikes1]]
+
+```
+int[] outLeftFilter = out.filterByProperty(0.5, 5, "left");
+int[] outRightFilter = out.filterByProperty(0.5, 5, "right");
+```
+###### Output:
+```
+outLeftFilter = [93, 257, 415, 575, 747, 928]
+outRightFilter = [93, 257, 415, 575, 747, 928]
+```
+
+
+#### Mean Height Filter
+
+[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/filtered_spike_2.png|alt=fspikes1]]
+
+```
+int[] outMeanFilter = out.filterByProperty(0.5, 5, "mean");
+```
+###### Output:
+```
+outMeanFilter = [93, 257, 415, 575, 747, 928]
+```
+
+
+#### Maximum & Minimum Height Filter
+
+[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/filtered_spike_3.png|alt=fspikes1]]
+
+```
+int[] outMinFilter = out.filterByProperty(0.5, 5, "min");
+int[] outMaxFilter = out.filterByProperty(0.5, 5, "max");
+```
+###### Output:
+```
+outMinFilter = [93, 257, 415, 575, 747, 928]
+outMaxFilter = [93, 257, 415, 575, 747, 928]
+```
