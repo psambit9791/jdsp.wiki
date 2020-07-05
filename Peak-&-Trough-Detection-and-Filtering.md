@@ -23,7 +23,7 @@ double[] ecgSignal = sObj.smoothSignal("same");
 
 The first step of peak detection is to identify all the peaks in the signal. Filtering can only be done on the identified peaks.
 
-###### CODE
+###### Code
 ```
 FindPeak fp = new FindPeak(this.highResSignal);
 
