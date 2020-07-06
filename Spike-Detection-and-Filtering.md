@@ -106,6 +106,6 @@ int[] outMinFilter = out.filterByProperty(0.5, 5, "min");
 ```
 ###### Output:
 ```
-outMinFilter = [93, 257, 415, 575, 747, 928]
 outMaxFilter = [93, 257, 415, 575, 747, 928]
+outMinFilter = [93, 257, 415, 575, 747, 928]
 ```
