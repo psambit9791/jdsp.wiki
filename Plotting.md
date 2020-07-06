@@ -1,4 +1,4 @@
-At present, the library supports only Line Plots. Next version aims to include Scatter plot as well.
+The library supports Line Plots and Scatter Plots.
 
 ### Initialising a Plot
 
