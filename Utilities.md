@@ -237,7 +237,7 @@ Converts ArrayList in <Double> or <Integer> to double[] or int[] respectively
 
 ###### Code
 ```
-ArrayList<Integer> integers = new ArrayList<Integer>(Arrays.asList(1, 2, 3, 4, 5));double[] test2 = {1.23310, 1.23320};
+ArrayList<Integer> integers = new ArrayList<Integer>(Arrays.asList(1, 2, 3, 4, 5));
 ArrayList<Double> numbers = new ArrayList<Double>(Arrays.asList(1.1, 2.22, 3.3, 4.4, 5.55));
 
 int[] out1 = UtilMethods.convertToPrimitiveInt(integers);
