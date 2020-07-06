@@ -258,8 +258,8 @@ Provides functions like argmin(), argmax() and argsort().
 double[] arr = {1, 2, 5, 3, 4, 6, 1, 6};
 int min1 = UtilMethods.argmin(arr, false); //Returns the last occurrence index if more than 1 min value
 int min2 = UtilMethods.argmin(arr, true); //Returns the first occurrence index if more than 1 min value
-int max1 = UtilMethods.argmin(arr, false); //Returns the last occurrence index if more than 1 max value
-int max2 = UtilMethods.argmin(arr, true); //Returns the first occurrence index if more than 1 max value
+int max1 = UtilMethods.argmax(arr, false); //Returns the last occurrence index if more than 1 max value
+int max2 = UtilMethods.argmax(arr, true); //Returns the first occurrence index if more than 1 max value
 
 double[] test1 = {1.23, 4.55, -1.33, 2.45, 6.78, 1.29};
 int[] sortedIndices = UtilMethods.argsort(test1, true)
