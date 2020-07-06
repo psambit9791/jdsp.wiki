@@ -262,7 +262,7 @@ int max1 = UtilMethods.argmax(arr, false); //Returns the last occurrence index i
 int max2 = UtilMethods.argmax(arr, true); //Returns the first occurrence index if more than 1 max value
 
 double[] test1 = {1.23, 4.55, -1.33, 2.45, 6.78, 1.29};
-int[] sortedIndices = UtilMethods.argsort(test1, true)
+int[] sortedIndices = UtilMethods.argsort(test1, true);
 ```
 
 ###### Output: 
