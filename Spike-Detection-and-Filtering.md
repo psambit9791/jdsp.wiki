@@ -101,8 +101,8 @@ outMeanFilter = [93, 257, 415, 575, 747, 928]
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/filtered_spike_3.png|alt=fspikes1]]
 
 ```
-int[] outMinFilter = out.filterByProperty(0.5, 5, "min");
 int[] outMaxFilter = out.filterByProperty(0.5, 5, "max");
+int[] outMinFilter = out.filterByProperty(0.5, 5, "min");
 ```
 ###### Output:
 ```
