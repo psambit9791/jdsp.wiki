@@ -131,8 +131,8 @@ int[] filteredProm1 = out.filterByProminence(0.2, 0.6);
 
 ###### GET WIDTH
 ```
-double[] outWidth = out.getWidth();
 double[][] outWidthData = out.getWidthData(); // To get the width, left base and right base at a relative height of 0.5
+double[] outWidth = out.getWidth();
 ```
 
 ###### WIDTH CALCULATION CODE
