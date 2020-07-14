@@ -14,7 +14,7 @@ This step basically creates a LinePlot object and initialises an empty chart wit
 ###### Code
 ```
 Plotting fig = new Plotting(600, 500, "Sample Figure", "Time", "Signal");
-fig.initialise_plot();
+fig.initialisePlot();
 ```
 
 <br/>
@@ -33,8 +33,8 @@ double[] signal1 = {2.0, 4.0, 2.0, 3.0, 1.0};
 double[] signal2 = {3.4, 6.7, 2.2, 1.6, 3.6};
 double[] time = {0.0, 1.0, 2.0, 3.0, 4.0};
 
-fig.add_signal("Signal 1", time, signal1, true);
-fig.add_signal("Signal 2", time, signal2, true);
+fig.addSignal("Signal 1", time, signal1, true);
+fig.addSignal("Signal 2", time, signal2, true);
 ```
 
 <br/>
@@ -52,8 +52,8 @@ fig.add_signal("Signal 2", time, signal2, true);
 final double[] points1 = {3.4, 6.7, 2.2, 1.6, 3.6};
 final double[] points2 = {1.6, 2.0, 5.3, -1.3, 2.2};
 
-fig.add_points("Points 1", time, points1, 'x');
-fig.add_points("Points 2", time, points2);
+fig.addPoints("Points 1", time, points1, 'x');
+fig.addPoints("Points 2", time, points2);
 ```
 
 <br/>
@@ -100,7 +100,7 @@ String outputFileName = "signal";
 // To plot on a window
 fig.plot();
 // TO save as an image
-fig.save_as_png(outputFileName);
+fig.saveAsPNG(outputFileName);
 ```
 
 ### OUTPUT:
