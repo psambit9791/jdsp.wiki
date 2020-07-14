@@ -66,9 +66,9 @@ transformer.idft();
 
 ###### CODE
 ```
-double[] outReal = transformer.get_real_signal(); //To get only the real component
-double[] outAbsolute = transformer.get_absolute_signal(); //To get the absolute value of the complex signal
-double[][] out = transformer.get_complex_signal(); // To get the complex signal
+double[] outReal = transformer.getRealSignal(); //To get only the real component
+double[] outAbsolute = transformer.getAbsoluteSignal(); //To get the absolute value of the complex signal
+double[][] out = transformer.getComplexSignal(); // To get the complex signal
 ```
 
 The image shows the plot of the complex output. As you can see, the real component represents the original signal: ![\sin(40\pi t) + \frac{1}{2}\sin(400\pi t)](https://render.githubusercontent.com/render/math?math=%5Csin(40%5Cpi%20t)%20%2B%20%5Cfrac%7B1%7D%7B2%7D%5Csin(400%5Cpi%20t))
