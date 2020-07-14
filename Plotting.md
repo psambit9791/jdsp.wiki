@@ -58,6 +58,35 @@ fig.add_points("Points 2", time, points2);
 
 <br/>
 
+### Adding Horizontal and Vertical Lines to the Plot
+
+###### Parameters
+For *Horizontal*:
+1. x_min: Starting point of the line
+2. x_max: Stopping point of the line
+3. y: Position where the line is drawn on y-axis
+
+For *Vertical*:
+1. x: Position where the line is drawn on x-axis
+2. y_min: Top point of the line
+3. y_max: Bottom point of the line
+
+###### Code
+```
+// For vertical lines
+double[][] verLines = {{0.0, 2.0, 3.4}, {1.0, 4.0, 6.7}, {2.0, 2.0, 2.2}, {3.0, 3.0, 1.6}, {4.0, 1.0, 3.6}};
+
+for (int i=0; i<verLines.length; i++) {
+    fig.vline(verLines[i][0], verLines[i][1], verLines[i][2]);
+}
+
+// For horizontal lines
+fig.hline(0.0, 4.0, 4.0);
+fig.hline(0.0, 4.0, 6.7);
+```
+
+<br/>
+
 ### Displaying and Saving the Plot
 
 The image is saved as a PNG image.
