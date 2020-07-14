@@ -7,8 +7,8 @@ We apply the Hilbert Transform on a real signal and to create an analytical sign
 ###### CODE
 ```
 Hilbert h = new Hilbert(signal);
-h.hilbert_transform();
-double[][] analytical_signal = h.get_output();
+h.hilbertTransform();
+double[][] analytical_signal = h.getOutput();
 ```
 
 #### OUTPUTS
@@ -17,17 +17,17 @@ double[][] analytical_signal = h.get_output();
 
 ###### CODE
 ```
-double[] envelope = h.get_amplitude_envelope();
+double[] envelope = h.getAmplitudeEnvelope();
 ```
 
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/transforms/hilbert/phase_freq.png|alt=phase_freq]]
 
 ###### CODE
 ```
-double[] phase = h.get_instantaneous_phase();
+double[] phase = h.getInstantaneousPhase();
 ```
 
 ```
 int Fs = 150; //Sampling Frequency of the original signal
-double[] frequency = h.get_instantaneous_frequency(Fs);
+double[] frequency = h.getInstantaneousFrequency(Fs);
 ```
