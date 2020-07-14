@@ -42,7 +42,7 @@ The parameters for this filter are as follows:
 ```
 String mode = "full"; //Can be "valid", "same"
 CrossCorrelation cc = new CrossCorrelation(signal, kernel);
-double[] out = cc.cross_correlate(mode);
+double[] out = cc.crossCorrelate(mode);
 ```  
 
 ###### Output: [6, 26, 14, 38, 15, 40, 43, 37, 36,  9,  0]
