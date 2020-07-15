@@ -27,7 +27,7 @@ The first step of spike detection is to identify all the peaks in the signal and
 ###### Code
 ```
 FindPeak fp = new FindPeak(this.highResSignal);
-Spike out = fp.get_spikes();
+Spike out = fp.getSpikes();
 
 double[] outLeftSpike = out.getLeftSpike();
 double[] outRightSpike = out.getRightSpike();
