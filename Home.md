@@ -33,6 +33,7 @@ This Wiki provides a guideline on using the different tools available in the lib
 - Transformations
   + [Fourier Transforms](https://github.com/psambit9791/jDSP/wiki/Fourier-Transforms)  
   + [Hilbert Transform](https://github.com/psambit9791/jDSP/wiki/Hilbert-Transform)
+  + [Principal Component Analysis](https://github.com/psambit9791/jDSP/wiki/Principal-Component-Analysis)
 - Peak Detection
   + [Peak & Trough Detection and Filtering](https://github.com/psambit9791/jDSP/wiki/Peak-&-Trough-Detection-and-Filtering)
   + [Spike Detection and Filtering](https://github.com/psambit9791/jDSP/wiki/Spike-Detection-and-Filtering)
