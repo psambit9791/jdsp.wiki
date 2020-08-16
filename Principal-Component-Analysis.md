@@ -7,7 +7,7 @@ We apply the Principal Component Analysis on multi-dimensional data to reduce th
 
 ###### CODE
 ```
-PCA p1 = new PCA(this.raw_signal, 1);
+PCA p1 = new PCA(raw_signal, 1);
 p1.fit();
 double[][] output = p1.transform();
 ```
