@@ -14,5 +14,5 @@ p1.fit();
 double[][] output = p1.transform();
 ```
 
-#### OUTPUT
+#### PCA OUTPUT
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/transforms/pca/pca.png|alt=dft]]
