@@ -1,5 +1,3 @@
-## Principal Component Analysis
-
 We apply the Principal Component Analysis on multi-dimensional data to reduce the dimensions while retaining maximal information by determining which features have maximum variance.
 
 
