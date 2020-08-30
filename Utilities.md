@@ -39,6 +39,17 @@ double[] out = UtilMethods.arange(start, stop, step);
 ###### Output: [3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5]
 <br/>
 
+### Absolute Value of 1-D Array
+
+###### Code
+```
+double[] a = {1.22, -3.41, -0.22, 5.44, -9.28};
+double[] out = UtilMethods.absoluteArray(a);
+```
+
+###### Output: [1.22, 3.41, 0.22, 5.44, 9.28]
+<br/>
+
 ### Reverse Array
 
 ###### Code
@@ -86,6 +97,47 @@ double[][] out = UtilMethods.pseudoInverse(matrix);
 
 ###### Output: 
 ![\begin{bmatrix} -0.639 & -0.167 & 0.306\\ -0.056 & 0.000 & 0.056\\ 0.528 & 0.167 & -0.194 \end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cbegin%7Bbmatrix%7D%20-0.639%20%26%20-0.167%20%26%200.306%5C%5C%20-0.056%20%26%200.000%20%26%200.056%5C%5C%200.528%20%26%200.167%20%26%20-0.194%20%5Cend%7Bbmatrix%7D)
+
+<br/>
+
+### Matrix Multiplication
+
+###### Code
+```
+double[][] m1 = {{1.0, 2.0, 3.0}, {4.0, 5.0, 6.0}, {7.0, 8.0, 9.0}};
+double[][] m2 = {{1.0, 2.0, 3.0}, {4.0, 5.0, 6.0}, {7.0, 8.0, 9.0}};
+double[][] out = UtilMethods.matrixMultiply(m1, m2);
+```
+
+###### Output: 
+![\begin{bmatrix} 30 & 36 & 42\\ 66 & 81 & 96\\ 102 & 126 & 150 \end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cbegin%7Bbmatrix%7D%2030%20%26%2036%20%26%2042%5C%5C%2066%20%26%2081%20%26%2096%5C%5C%20102%20%26%20126%20%26%20150%20%5Cend%7Bbmatrix%7D)
+
+<br/>
+
+### Matrix Transpose
+
+###### Code
+```
+double[][] matrix = {{1.0, 2.0, 3.0}, {4.0, 5.0, 6.0}, {7.0, 8.0, 9.0}};
+double[][] out = UtilMethods.transpose(matrix);
+```
+
+###### Output: 
+![\begin{bmatrix} 1 & 4 & 7\\ 2 & 5 & 8\\ 3 & 6 & 9 \end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cbegin%7Bbmatrix%7D%201%20%26%204%20%26%207%5C%5C%202%20%26%205%20%26%208%5C%5C%203%20%26%206%20%26%209%20%5Cend%7Bbmatrix%7D)
+
+<br/>
+
+
+### Absolute Value of a Matrix
+
+###### Code
+```
+double[][] m1 = {{1.22, -3.41, -0.22}, {-0.89, 1.6, 7.65}};
+double[][] out = UtilMethods.absoluteArray(m1);
+```
+
+###### Output: 
+![\begin{bmatrix} 1.22 & 3.41 & 0.22\\ 0.89 & 1.6 & 7.65\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cbegin%7Bbmatrix%7D%201.22%20%26%203.41%20%26%200.22%5C%5C%200.89%20%26%201.6%20%26%207.65%20%5Cend%7Bbmatrix%7D)
 
 <br/>
 
@@ -269,6 +321,26 @@ int[] sortedIndices = UtilMethods.argsort(test1, true);
 ###### Min Indices: 0, 6
 ###### Max Indices: 5, 7
 ###### sortedIndices: [2, 0, 5, 3, 1, 4]
+<br/>
+
+
+### Scalar Operations on 1-D Arrays
+Allows scalar operations of a single value to an array
+
+###### Code
+```
+double[] signal = {1.23, 6.54, 4.56, 9.04, 2.88};
+double[] addArr = UtilMethods.scalarArithmetic(signal, 1.02, "add");
+double[] subArr = UtilMethods.scalarArithmetic(signal, 1.02, "sub");
+double[] mulArr = UtilMethods.scalarArithmetic(signal, 1.02, "mul");
+double[] divArr = UtilMethods.scalarArithmetic(signal, 1.02, "div");
+```
+
+###### Output: 
+###### addArr: [2.25,  7.56,  5.58, 10.06,  3.9]
+###### subArr: [0.21, 5.52, 3.54, 8.02, 1.86]
+###### mulArr: [1.2546, 6.6708, 4.6512, 9.2208, 2.9376]
+###### divArr: [1.2059, 6.4118, 4.4706, 8.8627, 2.8235]
 <br/>
 
 
