@@ -18,7 +18,7 @@
 * **Peak Detection**
   - [Peak & Trough Detection and Filtering](https://github.com/psambit9791/jDSP/wiki/Peak-&-Trough-Detection-and-Filtering)
   - [Spike Detection and Filtering](https://github.com/psambit9791/jDSP/wiki/Spike-Detection-and-Filtering)
-* Windowing
+* **Windowing**
   - [Boxcar]()
   - [General Cosine]()
   - [Hamming]()
