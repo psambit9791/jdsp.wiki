@@ -17,5 +17,3 @@ double[] out = w1.getWindow();
 BoxCar w2 = new BoxCar(len, false); // For asymmetric
 double[] out = w2.getWindow();
 ```  
-
-
