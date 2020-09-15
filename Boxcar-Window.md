@@ -1,4 +1,4 @@
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/windows/boxcar.png|alt=median]]
+[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/windows/boxcar.png|alt=boxcar]]
 
 Symmetricity parameter is a boolean with the following effect:
   - ***TRUE*** : generates a symmetric window, for use in filter design
