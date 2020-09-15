@@ -1,6 +1,6 @@
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/windows/general_cosine.png|alt=median]]
 
-Symmetricity paramter is a boolean with the following effect:
+Symmetricity parameter is a boolean with the following effect:
   - ***TRUE*** : generates a symmetric window, for use in filter design
   - ***FALSE*** : generates a periodic window, for use in spectral analysis
 
