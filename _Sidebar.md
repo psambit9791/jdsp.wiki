@@ -36,3 +36,5 @@
   - [Bohman]()
 * [**Utilities**](https://github.com/psambit9791/jDSP/wiki/Utilities)
 * [**Plotting**](https://github.com/psambit9791/jDSP/wiki/Plotting)
+* **IO**
+  - [WAV File](https://github.com/psambit9791/jDSP/wiki/WAV-File-IO)
