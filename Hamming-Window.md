@@ -1,0 +1,19 @@
+[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/windows/hamming.png|alt=median]]
+
+Symmetricity paramter is a boolean with the following effect:
+  - ***TRUE*** : generates a symmetric window, for use in filter design
+  - ***FALSE*** : generates a periodic window, for use in spectral analysis
+
+The parameters for this window are as follows:
+* Window Length ⇨ 51
+
+###### Code
+```  
+int len = 51;
+
+Hamming w1 = new Hamming(len); // For symmetric
+double[] out = w1.getWindow();
+
+Hamming w2 = new Hamming(len, false); // For asymmetric
+double[] out = w2.getWindow();
+```
