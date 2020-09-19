@@ -92,11 +92,11 @@ fig.hline(0.0, 4.0, 6.7);
 The image is saved as a PNG image.
 
 ###### Parameters
-1. name: Filename to be saved as (extension not required)
+1. name: Filename to be saved as (extension is required)
 
 ###### Code
 ```
-String outputFileName = "signal";
+String outputFileName = "signal.png";
 // To plot on a window
 fig.plot();
 // TO save as an image
