@@ -19,7 +19,7 @@ The parameters for this filter are as follows:
 ```  
 int windowSize = 7; //can be anything less than length of signal  
 MedianFilter mf = new MedianFilter(signal, windowSize); //signal is of type double[]  
-double[] out = mf.medianFilter(); //get the result after filtering  
+double[] out = mf.filter(); //get the result after filtering  
 ```  
 
 
@@ -48,7 +48,7 @@ int deriv = 0; // Order of derivative
 int delta = 1; // Spacing of samples to which filter is applied
 Savgol s1 = new Savgol(signal, windowSize, polyOrder, deriv, delta); //signal is of type double[] 
 // ALSO: Savgol s1 = new Savgol(signal, windowSize, polyOrder) set deriv=0, delta=1 by DEFAULT
-double[] out = s1.savgolFilter(mode); //get the result after filtering 
+double[] out = s1.filter(mode); //get the result after filtering 
 ```
 
 
@@ -65,5 +65,5 @@ The parameters for this filter are as follows:
 ```  
 int windowSize = 7; //can be anything less than length of signal  
 Wiener wf = new Wiener(signal, windowSize); //signal is of type double[]  
-double[] out = wf.wienerFilter(); //get the result after filtering  
+double[] out = wf.filter(); //get the result after filtering  
 ```  
