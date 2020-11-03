@@ -73,8 +73,8 @@ Spike Filtering can be done using thresholds on the existing properties.
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/filtered_spike_1.png|alt=fspikes1]]
 
 ```
-int[] outLeftFilter = out.filterByProperty(0.5, 5, "left");
-int[] outRightFilter = out.filterByProperty(0.5, 5, "right");
+int[] outLeftFilter = out.filterByProperty(0.5, 5.0, "left");
+int[] outRightFilter = out.filterByProperty(0.5, 5.0, "right");
 ```
 ###### Output:
 ```
@@ -88,7 +88,7 @@ outRightFilter = [93, 257, 415, 575, 747, 928]
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/filtered_spike_2.png|alt=fspikes1]]
 
 ```
-int[] outMeanFilter = out.filterByProperty(0.5, 5, "mean");
+int[] outMeanFilter = out.filterByProperty(0.5, 5.0, "mean");
 ```
 ###### Output:
 ```
@@ -101,8 +101,8 @@ outMeanFilter = [93, 257, 415, 575, 747, 928]
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/filtered_spike_3.png|alt=fspikes1]]
 
 ```
-int[] outMaxFilter = out.filterByProperty(0.5, 5, "max");
-int[] outMinFilter = out.filterByProperty(0.5, 5, "min");
+int[] outMaxFilter = out.filterByProperty(0.5, 5.0, "max");
+int[] outMinFilter = out.filterByProperty(0.5, 5.0, "min");
 ```
 ###### Output:
 ```
