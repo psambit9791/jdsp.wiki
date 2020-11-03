@@ -71,7 +71,7 @@ int[] outPlateau = out.findPlateauSize(peaks);
 
 ###### PLATEAU SIZE FILTERING CODE
 ```
-int[] outFilteredPS1 = out.filterByPlateauSize(2, 4);
+int[] outFilteredPS1 = out.filterByPlateauSize(2.0, 4.0);
 ```
 
 #### Peak Distance
@@ -143,5 +143,5 @@ double[] width = widthData[0];
 
 ###### WIDTH FILTERING CODE
 ```
-int[] filteredWidth1 = out.filterByWidth(5, 20);
+int[] filteredWidth1 = out.filterByWidth(5.0, 20.0);
 ```
