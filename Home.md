@@ -8,14 +8,14 @@ This Wiki provides a guideline on using the different tools available in the lib
 
 <br/><br/>
 
-#### The Wiki has three primary sections:
+#### The Wiki has five primary sections:
 1. **Filter** ⇨ Expands on frequency-based filters and kernel-based  filters
 2. **Transform** ⇨ Expands on transforms like Fourier and Hilbert
 3. **Signal** ⇨ Expands on different processes on the signal like smoothing, detrending etc.
 3. **Peak Detection** ⇨ Functions to detect peaks and spikes and filter them using properties
 3. **Windowing** ⇨ Provides different kinds of window functions like Hamming, Hanning etc.
 
-#### Two other sections are also included which are miscellaneous utilities:
+#### Three other sections are also included which are miscellaneous utilities:
 1. **Utility** ⇨ Provides methods like *arange()*, *linspace()*, *concatenate()*, *split()* etc
 2. **Plotting** ⇨ Provides a tool to plot signals against time using a line plot
 3. **IO** ⇨ Expands on input and output of different types of files
