@@ -4,13 +4,13 @@
 
 * **Filters**
   - Frequency-Based Filters
-    + Butterworth Filter (https://github.com/psambit9791/jDSP/wiki/Butterworth-Filter)
-    + Chebyshev Filter (https://github.com/psambit9791/jDSP/wiki/Chebyshev-Filter)
-    + Bessel Filter (https://github.com/psambit9791/jDSP/wiki/Bessel-Filter)
-  - [Kernel-Based Filter]
-    + Median Filter (https://github.com/psambit9791/jDSP/wiki/Median-Filter)
-    + Savitzky-Golay Filter (https://github.com/psambit9791/jDSP/wiki/Savitzky-Golay-Filter)
-    + Wiener Filter (https://github.com/psambit9791/jDSP/wiki/Wiener-Filter)
+    + [Butterworth Filter](https://github.com/psambit9791/jDSP/wiki/Butterworth-Filter)
+    + [Chebyshev Filter](https://github.com/psambit9791/jDSP/wiki/Chebyshev-Filter)
+    + [Bessel Filter](https://github.com/psambit9791/jDSP/wiki/Bessel-Filter)
+  - Kernel-Based Filter
+    + [Median Filter](https://github.com/psambit9791/jDSP/wiki/Median-Filter)
+    + [Savitzky-Golay Filter](https://github.com/psambit9791/jDSP/wiki/Savitzky-Golay-Filter)
+    + [Wiener Filter](https://github.com/psambit9791/jDSP/wiki/Wiener-Filter)
 * **Signals**
   - [Detrend](https://github.com/psambit9791/jDSP/wiki/Detrend)
   - [Smooth](https://github.com/psambit9791/jDSP/wiki/Smooth)
