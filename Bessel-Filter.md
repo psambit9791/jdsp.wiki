@@ -1,0 +1,75 @@
+###### The examples provided here use this signal: 
+![\sin(10\pi t) + \sin(30\pi t) + \sin(60\pi t)](https://render.githubusercontent.com/render/math?math=%5Csin(10%5Cpi%20t)%20%2B%20%5Csin(30%5Cpi%20t)%20%2B%20%5Csin(60%5Cpi%20t))
+
+
+## Bessel Filter
+
+[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/bessel/bessel.png|alt=bessel]]
+
+#### Low-Pass Filter
+
+The parameters for this filter are as follows:
+* Order ⇨ 4
+* Cutoff Frequency ⇨ 9Hz
+* Sampling Frequency ⇨ 100Hz
+
+###### Code
+```  
+int Fs = 100; //Sampling Frequency in Hz  
+int order = 4; //order of the filter  
+int cutOff = 9; //Cut-off Frequency  
+Bessel flt = new Bessel(signal, Fs); //signal is of type double[]  
+double[] result = flt.lowPassFilter(order, cutOff); //get the result after filtering
+```  
+
+#### High-Pass Filter
+
+The parameters for this filter are as follows:
+* Order ⇨ 4
+* Cutoff Frequency ⇨ 29Hz
+* Sampling Frequency ⇨ 100Hz
+
+###### Code
+```  
+int Fs = 100; //Sampling Frequency in Hz  
+int order = 4; //order of the filter  
+int cutOff = 29; //Cut-off Frequency  
+Bessel flt = new Bessel(signal, Fs); //signal is of type double[]  
+double[] result = flt.highPassFilter(order, cutOff); //get the result after filtering  
+```  
+
+#### Band-Pass Filter
+
+The parameters for this filter are as follows:
+* Order ⇨ 4
+* Lower Cutoff Frequency ⇨ 12Hz
+* Upper Cutoff Frequency ⇨ 18Hz
+* Sampling Frequency ⇨ 100Hz
+
+###### Code
+```  
+int Fs = 100; //Sampling Frequency in Hz  
+int order = 4; //order of the filter  
+int lowCutOff = 12; //Lower Cut-off Frequency  
+int highCutOff = 18; //Higher Cut-off Frequency  
+Bessel flt = new Bessel(signal, Fs); //signal is of type double[]  
+double[] result = flt.bandPassFilter(order, lowCutOff, highCutOff); //get the result after filtering  
+```  
+
+#### Band-Stop Filter
+
+The parameters for this filter are as follows:
+* Order ⇨ 4
+* Lower Cutoff Frequency ⇨ 7Hz
+* Upper Cutoff Frequency ⇨ 28Hz
+* Sampling Frequency ⇨ 100Hz
+
+###### Code
+```  
+int Fs = 100; //Sampling Frequency in Hz  
+int order = 4; //order of the filter  
+int lowCutOff = 7; //Lower Cut-off Frequency  
+int highCutOff = 28; //Higher Cut-off Frequency  
+Bessel flt = new Bessel(signal, Fs); //signal is of type double[]  
+double[] result = flt.bandStopFilter(order, lowCutOff, highCutOff); //get the result after filtering  
+```  
