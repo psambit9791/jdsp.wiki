@@ -1,4 +1,4 @@
-# Welcome to the jDSP wiki!
+# Welcome to the JDSP wiki!
 
 [[https://github.com/psambit9791/jDSP/blob/master/res/img/jDSP-Logo.png|alt=jdsp]]
 
