@@ -1,7 +1,5 @@
 # Welcome to the jDSP wiki!
 
-**DISCLAIMER: This Wiki is still under development**
-
 [[https://github.com/psambit9791/jDSP/blob/master/res/img/jDSP-Logo.png|alt=jdsp]]
 
 This Wiki provides a guideline on using the different tools available in the library and also, focuses on specific use cases where such tools might be required. This library was created because while working on many Android apps, I realised that, receiving data from external devices on the phone was not enough and it was often important (specially devices which are not always guaranteed to be connected to the internet) to process the incoming signals on the phone itself.
