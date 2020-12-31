@@ -15,6 +15,7 @@
   - [Detrend](https://github.com/psambit9791/jDSP/wiki/Detrend)
   - [Smooth](https://github.com/psambit9791/jDSP/wiki/Smooth)
   - [Decimate](https://github.com/psambit9791/jDSP/wiki/Decimate)
+  - [Resample](https://github.com/psambit9791/jDSP/wiki/Resample)
   - [Convolution/Cross-Correlation](https://github.com/psambit9791/jDSP/wiki/Convolution-&-Cross-Correlation)
   - [Generate](https://github.com/psambit9791/jDSP/wiki/Generate)
 * **Transformations**
