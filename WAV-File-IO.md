@@ -16,7 +16,7 @@ Variable ```signal``` is a 2D array which contains channels and channel content
 
 ```
 Wav objWrite = new Wav();
-int channels = 2;
-objWrite.putData(signal, channels, "int", outputFileName); // Can be "int", "long" or "double' depending on the content of signal
+int samplingRate = 44100;
+objWrite.putData(signal, samplingRate, "int", outputFileName); // Can be "int", "long" or "double' depending on the content of signal
 ```
 
