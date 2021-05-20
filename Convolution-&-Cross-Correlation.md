@@ -46,3 +46,22 @@ double[] out = cc.crossCorrelate(mode);
 ```  
 
 ###### Output: [6, 26, 14, 38, 15, 40, 43, 37, 36,  9,  0]
+
+<br/>
+
+## Autocorrelation
+
+Performs autocorrelation using the cross-correlation process.
+
+<br/>
+
+
+###### Signal used: [2, 8, 0, 4, 1, 9, 9, 0]
+
+###### Code
+```
+CrossCorrelation cc = new CrossCorrelation(signal);
+double[] out = cc.crossCorrelate(mode);
+```  
+
+###### Output: [0, 18, 90, 74, 52, 77, 110, 247, 110, 77, 52, 74, 90, 18, 0]
