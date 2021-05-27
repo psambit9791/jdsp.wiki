@@ -3,7 +3,7 @@
 * [Home](https://github.com/psambit9791/jDSP/wiki)
 
 * **Filters**
-  - Frequency-Based Filters
+  - IIR Filters
     + [Butterworth Filter](https://github.com/psambit9791/jDSP/wiki/Butterworth-Filter)
     + [Chebyshev Filter](https://github.com/psambit9791/jDSP/wiki/Chebyshev-Filter)
     + [Bessel Filter](https://github.com/psambit9791/jDSP/wiki/Bessel-Filter)
