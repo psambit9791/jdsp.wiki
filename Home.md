@@ -62,7 +62,7 @@ This Wiki provides a guideline on using the different tools available in the lib
   + [Bartlett](https://github.com/psambit9791/jDSP/wiki/Bartlett-Window)
   + [Bartlett-Hann](https://github.com/psambit9791/jDSP/wiki/Bartlett-Hann-Window)
   + [Bohman](https://github.com/psambit9791/jDSP/wiki/Bohman-Window)
-  + [Kaiser](https://github.com/psambit9791/jDSP/wiki/Kaiser)
+  + [Kaiser](https://github.com/psambit9791/jDSP/wiki/Kaiser-Window)
 - IO
   + [WAV File](https://github.com/psambit9791/jDSP/wiki/WAV-File-IO)
   + [CSV File](https://github.com/psambit9791/jDSP/wiki/CSV-File-IO)
