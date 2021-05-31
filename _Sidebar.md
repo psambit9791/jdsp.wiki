@@ -44,6 +44,7 @@
   - [Bartlett](https://github.com/psambit9791/jDSP/wiki/Bartlett-Window)
   - [Bartlett-Hann](https://github.com/psambit9791/jDSP/wiki/Bartlett-Hann-Window)
   - [Bohman](https://github.com/psambit9791/jDSP/wiki/Bohman-Window)
+  - [Kaiser](https://github.com/psambit9791/jDSP/wiki/Kaiser)
 * **IO**
   - [WAV File](https://github.com/psambit9791/jDSP/wiki/WAV-File-IO)
   - [CSV File](https://github.com/psambit9791/jDSP/wiki/CSV-File-IO)
