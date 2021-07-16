@@ -10,6 +10,7 @@
   - FIR Filters
     + [Windowed FIR](https://github.com/psambit9791/jDSP/wiki)
     + [Windowed FIR with Gain](https://github.com/psambit9791/jDSP/wiki)
+    + [Last-Squares Optimised FIR](https://github.com/psambit9791/jDSP/wiki)
   - Kernel-Based Filter
     + [Median Filter](https://github.com/psambit9791/jDSP/wiki/Median-Filter)
     + [Savitzky-Golay Filter](https://github.com/psambit9791/jDSP/wiki/Savitzky-Golay-Filter)
