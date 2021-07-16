@@ -5,6 +5,8 @@ The **Generate** class helps to generate waveforms for certain periodic function
 4. Sawtooth Signal
 5. Gaussian Pulse
 6. Unit Impulse
+7. Morlet Wavelet
+8. Ricker Wavelet
 
 All the signals generated here have a **sampling frequency** of **100Hz** and **signal frequency** of **10Hz**.
 
@@ -75,4 +77,29 @@ int Fs = 100;
 Generate gp = new Generate(0, 1, Fs);
 double position = 0.5; //middle of the signal
 double[] out = gp.generateUnitImpulse(position);
+```
+
+#### Morlet Wavelet
+[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/morlet.png|alt=morlet]]
+
+###### Code
+```
+int Fs = 100;
+Generate gp = new Generate(0, 1, Fs);
+int points = 100;
+double omega0 = 5; //central frequency
+double scaling = 1;
+double[] out = gp.generateMorlet(points, omega0, scaling);
+```
+
+#### Ricker Wavelet
+[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/ricker.png|alt=ricker]]
+
+###### Code
+```
+int Fs = 100;
+Generate gp = new Generate(0, 1, Fs);
+int points = 100;
+double width = 4; 
+double[] out = gp.generateRicker(points, width);
 ```
