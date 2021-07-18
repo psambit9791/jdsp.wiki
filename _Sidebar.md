@@ -8,9 +8,9 @@
     + [Chebyshev Filter](https://github.com/psambit9791/jDSP/wiki/Chebyshev-Filter)
     + [Bessel Filter](https://github.com/psambit9791/jDSP/wiki/Bessel-Filter)
   - FIR Filters
-    + [Windowed FIR](https://github.com/psambit9791/jDSP/wiki/Windowed-FIR)
-    + [Windowed FIR with Gain](https://github.com/psambit9791/jDSP/wiki/Windowed-FIR-with-Gain)
-    + [Least-Squares Optimised FIR](https://github.com/psambit9791/jDSP/wiki/FIR-Least-Squares)
+    + [Windowed FIR](https://github.com/psambit9791/jDSP/wiki/Windowed-FIR-Filter)
+    + [Windowed FIR with Gain](https://github.com/psambit9791/jDSP/wiki/Windowed-FIR-Filter-with-Gain)
+    + [Least-Squares Optimised FIR](https://github.com/psambit9791/jDSP/wiki/FIR-Filter-Least-Squares)
   - Kernel-Based Filter
     + [Median Filter](https://github.com/psambit9791/jDSP/wiki/Median-Filter)
     + [Savitzky-Golay Filter](https://github.com/psambit9791/jDSP/wiki/Savitzky-Golay-Filter)
