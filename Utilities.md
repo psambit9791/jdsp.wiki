@@ -344,6 +344,26 @@ double[] divArr = UtilMethods.scalarArithmetic(signal, 1.02, "div");
 <br/>
 
 
+### Trigonometric Operations on 1-D Arrays
+Allows scalar operations of a single value to an array
+
+###### Code
+```
+double[] signal = {1.23, 6.54, 4.56, 9.04, 2.88};
+double[] addArr = UtilMethods.scalarArithmetic(signal, 1.02, "add");
+double[] subArr = UtilMethods.scalarArithmetic(signal, 1.02, "sub");
+double[] mulArr = UtilMethods.scalarArithmetic(signal, 1.02, "mul");
+double[] divArr = UtilMethods.scalarArithmetic(signal, 1.02, "div");
+```
+
+###### Output: 
+###### addArr: [2.25,  7.56,  5.58, 10.06,  3.9]
+###### subArr: [0.21, 5.52, 3.54, 8.02, 1.86]
+###### mulArr: [1.2546, 6.6708, 4.6512, 9.2208, 2.9376]
+###### divArr: [1.2059, 6.4118, 4.4706, 8.8627, 2.8235]
+<br/>
+
+
 ### ECG Signal
 Returns an electrocardiogram as an example for a 1-D signal.
 
@@ -351,3 +371,24 @@ Returns an electrocardiogram as an example for a 1-D signal.
 ```
 double[] data = UtilMethods.electrocardiogram();
 ```
+
+### Log and Antilog
+
+### Hankel and Toeplitx Matrices
+
+### Sinc Function
+
+### Chebyshev Evaluation
+
+
+### Element-by-Element Operations of Matrices
+
+###### Code
+```
+abc
+```
+
+###### Output: 
+![\begin{bmatrix} 1.22 & 3.41 & 0.22\\ 0.89 & 1.6 & 7.65\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cbegin%7Bbmatrix%7D%201.22%20%26%203.41%20%26%200.22%5C%5C%200.89%20%26%201.6%20%26%207.65%20%5Cend%7Bbmatrix%7D)
+
+<br/>
