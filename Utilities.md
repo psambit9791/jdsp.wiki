@@ -373,22 +373,147 @@ double[] data = UtilMethods.electrocardiogram();
 ```
 
 ### Log and Antilog
+Computes the log and antilog of a value using the base.
 
-### Hankel and Toeplitx Matrices
-
-### Sinc Function
-
-### Chebyshev Evaluation
-
-
-### Element-by-Element Operations of Matrices
-
-###### Code
+###### Log Code
 ```
-abc
+int base = 2;
+int input_val = 256;
+double out = UtilMethods.log(input_val, base);
 ```
 
 ###### Output: 
-![\begin{bmatrix} 1.22 & 3.41 & 0.22\\ 0.89 & 1.6 & 7.65\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cbegin%7Bbmatrix%7D%201.22%20%26%203.41%20%26%200.22%5C%5C%200.89%20%26%201.6%20%26%207.65%20%5Cend%7Bbmatrix%7D)
+###### out: 8.0
+
+###### Antilog Code
+```
+int base = 10;
+int input_val = 122.0;
+double out = UtilMethods.log(input_val, base);
+```
+###### Output: 
+###### out: 2.08636
+<br/>
+
+### Toeplitz and Hankel Matrices
+These functions are used to construct a Toeplitz and Hankel matrix from the input vector.
+For Hankel, the last row can also be defined.
+
+###### Toeplitz Code
+```
+double[] c = {1,2,3,4};
+double[][] output = UtilMethods.toeplitz(c);
+```
+
+###### Output: 
+![\begin{bmatrix} 1 & 2 & 3 & 4\\ 2 & 1 & 2 & 3\\ 3 & 2 & 1 & 2\\ 4 & 3 & 2 & 1\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Bbmatrix%7D+1+%26+2+%26+3+%26+4%5C%5C+2+%26+1+%26+2+%26+3%5C%5C+3+%26+2+%26+1+%26+2%5C%5C+4+%26+3+%26+2+%26+1%5Cend%7Bbmatrix%7D)
+
+###### Hankel Code
+```
+double[] c = {1, 2, 3, 4};
+double[] r = {4, 7, 7, 8, 9};
+double[][] output = UtilMethods.hankel(c, r);
+```
+###### Output:
+![\begin{bmatrix} 1 & 2 & 3 & 4 & 7\\ 2 & 3 & 4 & 7 & 7\\ 3 & 4 & 7 & 7 & 8\\ 4 & 7 & 7 & 8 & 9\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Bbmatrix%7D+1+%26+2+%26+3+%26+4+%26+7%5C%5C+2+%26+3+%26+4+%26+7+%26+7%5C%5C+3+%26+4+%26+7+%26+7+%26+8%5C%5C+4+%26+7+%26+7+%26+8+%26+9%5Cend%7Bbmatrix%7D)
+<br/>
+
+
+### Sinc Function
+Computes the normalised sinc function for the input value.
+
+###### Code
+```
+double x_num = 0.23;
+double out_num = UtilMethods.sinc(x_num);
+double[] x_arr = {0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9};
+double[] out_arr = UtilMethods.sinc(x_arr);
+```
+###### Output:
+###### out_num: 0.9152265417
+###### out_arr: [0.9836, 0.9355, 0.8584, 0.7568, 0.6366, 0.5046, 0.3679, 0.2339, 0.1093]
+<br/>
+
+### Chebyshev Evaluation
+Evaluate a Chebyshev series at point(s) x
+
+###### Code
+```
+double[] arr = {1000.0, 2.0, 3.4, 17.0, 50.0};
+
+double x_val = 2.0;
+double out_val = UtilMethods.chebyEval(x_val, arr);
+
+double[] x_arr = {1.0, 2.0, 3.0, 4.0, 5.0};
+double[] out_arr = UtilMethods.chebyEval(x_arr, arr);
+```
+
+###### Output:
+###### out_val: 1047.4
+###### out_arr: [-470.2, 1047.4, 23580.4,  97134.8, 263716.6]
+<br/>
+
+### Element-by-Element Operations of Matrices
+These set of function allows operating on a RealMatrix at the element level. The operations are: multiplication, addition, subtraction and division. It operates in 3 models: EBE (element-by-element) in which both matrices must have the same shape, Row-wise in which both matrices must have same number of columns and, Column-wise in which both matrices must have the same number of rows.
+
+###### Input:
+![\begin{bmatrix} 1.0 & 2.0\\ 2.0 & 0.5\\ 3.0 & 4.0\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Bbmatrix%7D+1.0+%26+2.0%5C%5C+2.0+%26+0.5%5C%5C+3.0+%26+4.0%5Cend%7Bbmatrix%7D)
+
+###### Multiplication Code
+```
+double[][] m1 = {{1.0, 2.0}, {2.0, 0.5}, {3.0, 4.0}};
+
+double[][] m2 = {{1.0, 2.0}, {2.0, 0.5}, {3.0, 4.0}};
+RealMatrix out = UtilMethods.ebeMultiply(MatrixUtils.createRealMatrix(m1), MatrixUtils.createRealMatrix(m2));
+double[][] m2_row = {{0.5, 1.0}};
+RealMatrix out_row = UtilMethods.ebeMultiply(MatrixUtils.createRealMatrix(m1), MatrixUtils.createRealMatrix(m2_row), "row");
+double[][] m2_col = {{0.5}, {1.0}, {2.0}};
+RealMatrix out_col = UtilMethods.ebeMultiply(MatrixUtils.createRealMatrix(m1), MatrixUtils.createRealMatrix(m2_col), "column");
+```
+
+###### Multiplication Output: 
+###### EBE Output:
+![\begin{bmatrix} 1.0 & 4.0\\ 4.0 & 0.25\\ 9.0 & 16.0\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Bbmatrix%7D+1.0+%26+4.0%5C%5C+4.0+%26+0.25%5C%5C+9.0+%26+16.0%5Cend%7Bbmatrix%7D)
+###### Row-wise Output:
+![\begin{bmatrix} 0.5 & 2.0\\ 1.0 & 0.5\\ 1.5 & 4.0\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Bbmatrix%7D+0.5+%26+2.0%5C%5C+1.0+%26+0.5%5C%5C+1.5+%26+4.0%5Cend%7Bbmatrix%7D)
+###### Column-wise Output:
+![\begin{bmatrix} 0.5 & 1.0\\ 2.0 & 0.5\\ 6.0 & 8.0\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Bbmatrix%7D+0.5+%26+1.0%5C%5C+2.0+%26+0.5%5C%5C+6.0+%26+8.0%5Cend%7Bbmatrix%7D)
+
+
+###### Addition Code
+```
+double[][] m1 = {{1.0, 2.0}, {2.0, 0.5}, {3.0, 4.0}};
+
+double[][] m2 = {{1.0, 2.0}, {2.0, 0.5}, {3.0, 4.0}};
+RealMatrix out = UtilMethods.ebeAdd(MatrixUtils.createRealMatrix(m1), MatrixUtils.createRealMatrix(m2));
+double[][] m2_row = {{0.5, 1.0}};
+RealMatrix out_row = UtilMethods.ebeAdd(MatrixUtils.createRealMatrix(m1), MatrixUtils.createRealMatrix(m2_row), "row");
+double[][] m2_col = {{0.5}, {1.0}, {2.0}};
+RealMatrix out_col = UtilMethods.ebeAdd(MatrixUtils.createRealMatrix(m1), MatrixUtils.createRealMatrix(m2_col), "column");
+```
+
+###### Subtraction Code
+```
+double[][] m1 = {{1.0, 2.0}, {2.0, 0.5}, {3.0, 4.0}};
+
+double[][] m2 = {{1.0, 2.0}, {2.0, 0.5}, {3.0, 4.0}};
+RealMatrix out = UtilMethods.ebeSubtract(MatrixUtils.createRealMatrix(m1), MatrixUtils.createRealMatrix(m2));
+double[][] m2_row = {{0.5, 1.0}};
+RealMatrix out_row = UtilMethods.ebeSubtract(MatrixUtils.createRealMatrix(m1), MatrixUtils.createRealMatrix(m2_row), "row");
+double[][] m2_col = {{0.5}, {1.0}, {2.0}};
+RealMatrix out_col = UtilMethods.ebeSubtract(MatrixUtils.createRealMatrix(m1), MatrixUtils.createRealMatrix(m2_col), "column");
+```
+
+###### Division Code
+```
+double[][] m1 = {{1.0, 2.0}, {2.0, 0.5}, {3.0, 4.0}};
+
+double[][] m2 = {{1.0, 2.0}, {2.0, 0.5}, {3.0, 4.0}};
+RealMatrix out = UtilMethods.ebeDivide(MatrixUtils.createRealMatrix(m1), MatrixUtils.createRealMatrix(m2));
+double[][] m2_row = {{0.5, 1.0}};
+RealMatrix out_row = UtilMethods.ebeDivide(MatrixUtils.createRealMatrix(m1), MatrixUtils.createRealMatrix(m2_row), "row");
+double[][] m2_col = {{0.5}, {1.0}, {2.0}};
+RealMatrix out_col = UtilMethods.ebeDivide(MatrixUtils.createRealMatrix(m1), MatrixUtils.createRealMatrix(m2_col), "column");
+```
 
 <br/>
