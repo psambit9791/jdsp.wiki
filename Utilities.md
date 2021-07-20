@@ -345,22 +345,29 @@ double[] divArr = UtilMethods.scalarArithmetic(signal, 1.02, "div");
 
 
 ### Trigonometric Operations on 1-D Arrays
-Allows scalar operations of a single value to an array
+Allows trigonometric operations on an array element-wise
 
 ###### Code
 ```
-double[] signal = {1.23, 6.54, 4.56, 9.04, 2.88};
-double[] addArr = UtilMethods.scalarArithmetic(signal, 1.02, "add");
-double[] subArr = UtilMethods.scalarArithmetic(signal, 1.02, "sub");
-double[] mulArr = UtilMethods.scalarArithmetic(signal, 1.02, "mul");
-double[] divArr = UtilMethods.scalarArithmetic(signal, 1.02, "div");
+double[] arr1 = {1.23, 6.54, 4.56, 9.04, 2.88};
+double[] sinArr = UtilMethods.trigonometricArithmetic(arr1, "sin");
+double[] cosArr = UtilMethods.trigonometricArithmetic(arr1, "cos");
+double[] tanArr = UtilMethods.trigonometricArithmetic(arr1, "tan");
+
+double[] arr2 = {-0.92, -0.38, 0.25, 0.55, 0.98};
+double[] asinArr = UtilMethods.trigonometricArithmetic(arr2, "asin");
+double[] acosArr = UtilMethods.trigonometricArithmetic(arr2, "acos");
+double[] atanArr = UtilMethods.trigonometricArithmetic(arr2, "atan");
 ```
 
 ###### Output: 
-###### addArr: [2.25,  7.56,  5.58, 10.06,  3.9]
-###### subArr: [0.21, 5.52, 3.54, 8.02, 1.86]
-###### mulArr: [1.2546, 6.6708, 4.6512, 9.2208, 2.9376]
-###### divArr: [1.2059, 6.4118, 4.4706, 8.8627, 2.8235]
+###### sinArr: [0.9425 ,  0.2540  , -0.9884,  0.3754,  0.2586]
+###### cosArr: [0.3342,  0.9672, -0.1518, -0.9269 , -0.9660]
+###### tanArr: [2.8198,  0.2626,  6.5113, -0.4050, -0.2677]
+
+###### asinArr: [-1.1681, -0.3898,  0.2527,  0.5824,  1.3705]
+###### acosArr: [2.7389, 1.9606, 1.3181, 0.9884, 0.2003]
+###### atanArr: [-0.7438, -0.3631,  0.2450,  0.5028,  0.7753]
 <br/>
 
 
