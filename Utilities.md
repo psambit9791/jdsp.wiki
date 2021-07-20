@@ -461,7 +461,7 @@ double[] out_arr = UtilMethods.chebyEval(x_arr, arr);
 <br/>
 
 ### Element-by-Element Operations of Matrices
-These set of function allows operating on a RealMatrix at the element level. The operations are: multiplication, addition, subtraction and division. It operates in 3 models: EBE (element-by-element) in which both matrices must have the same shape, Row-wise in which both matrices must have same number of columns and, Column-wise in which both matrices must have the same number of rows.
+These set of function allows operating on a RealMatrix at the element level. The operations are: multiplication, addition, subtraction and division. It operates in 3 modes: EBE (element-by-element) in which both matrices must have the same shape, Row-wise in which both matrices must have same number of columns and, Column-wise in which both matrices must have the same number of rows.
 
 ###### Input:
 ![\begin{bmatrix} 1.0 & 2.0\\ 2.0 & 0.5\\ 3.0 & 4.0\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Bbmatrix%7D+1.0+%26+2.0%5C%5C+2.0+%26+0.5%5C%5C+3.0+%26+4.0%5Cend%7Bbmatrix%7D)
