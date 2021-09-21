@@ -16,7 +16,7 @@ double[] resampled = rs.resampleSignal();
 
 The following plot shows the output of resampling compared to the original signal.
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/resample/resample.png|alt=signal]]
+[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/resample/resample.png|alt=fft_resample]]
 
 
 ### The Polyphase Filtering Method
@@ -30,4 +30,4 @@ double[] resampled = rs.resampleSignal();
 
 The following plot shows the output of resampling compared to the original signal.
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/resample/resample_poly.png|alt=signal]]
+[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/resample/resample_poly.png|alt=poly_resample]]
