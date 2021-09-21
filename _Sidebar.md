@@ -46,6 +46,11 @@
   - [Bartlett-Hann](https://github.com/psambit9791/jDSP/wiki/Bartlett-Hann-Window)
   - [Bohman](https://github.com/psambit9791/jDSP/wiki/Bohman-Window)
   - [Kaiser](https://github.com/psambit9791/jDSP/wiki/Kaiser-Window)
+- **Splines**
+  + [Akima Spline](https://github.com/psambit9791/jDSP/wiki/Akima-Spline)
+  + [B Spline](https://github.com/psambit9791/jDSP/wiki/B-Spline)
+  + [Quadratic Spline](https://github.com/psambit9791/jDSP/wiki/Quadratic-Spline)
+  + [Cubic Spline](https://github.com/psambit9791/jDSP/wiki/Cubic-Spline)
 * **IO**
   - [WAV File](https://github.com/psambit9791/jDSP/wiki/WAV-File-IO)
   - [CSV File](https://github.com/psambit9791/jDSP/wiki/CSV-File-IO)
