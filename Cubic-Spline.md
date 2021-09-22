@@ -1,5 +1,3 @@
-## FIRWin1
-
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/splines/b3.png|alt=cubic]]
 
 The cubic spline is a B-spline of order 3. JDSP provides the CubicSpline class as a child class of BSpline.
