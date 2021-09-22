@@ -1,5 +1,3 @@
-## FIRWin1
-
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/splines/b2.png|alt=quadratic]]
 
 The cubic spline is a B-spline of order 2. JDSP provides the QuadraticSpline class as a child class of BSpline.
