@@ -1,5 +1,3 @@
-## FIRWin1
-
 The B-spline can have orders from 2 to 5.
 Outputs are generated for a spline with 201 points for a signal with 41 points - first image is a B-spline of order 4, the second image is of order 5.
 
