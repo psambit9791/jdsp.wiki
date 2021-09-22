@@ -10,8 +10,8 @@ This signal has 20 datapoints; the objective is to increase the number of sample
 
 ###### CODE
 ```
-Resample rs = new Resample(this.signal, 100);
-double[] resampled = rs.resampleSignal();
+Resample rs = new Resample(100);
+double[] resampled = rs.resampleSignal(this.signal);
 ```
 
 The following plot shows the output of resampling compared to the original signal.
@@ -24,8 +24,8 @@ The following plot shows the output of resampling compared to the original signa
 
 ###### CODE
 ```
-Resample rs = new Resample(this.signal, 100, 20, "constant");
-double[] resampled = rs.resampleSignal();
+Resample rs = new Resample(100, 20, "constant");
+double[] resampled = rs.resampleSignal(this.signal);
 ```
 
 The following plot shows the output of resampling compared to the original signal.
