@@ -2,7 +2,7 @@
 
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/splines/b3.png|alt=cubic]]
 
-The cubic spline is a B-spline of degree 3. JDSP provides the CubicSpline class as a child class of BSpline.
+The cubic spline is a B-spline of order 3. JDSP provides the CubicSpline class as a child class of BSpline.
 The output for a spline with 201 points for a signal with 41 points is shown in the image.
 
 **computeFunction()** accepts two arguments - a monotonoically increasing interval (*x*) and their values (*y*).
