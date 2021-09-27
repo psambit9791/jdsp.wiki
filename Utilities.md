@@ -50,6 +50,17 @@ double[] out = UtilMethods.absoluteArray(a);
 ###### Output: [1.22, 3.41, 0.22, 5.44, 9.28]
 <br/>
 
+### Flatten a 2-D Matrix
+
+###### Code
+```
+double[][] matrix = {{1.0, 2.0, 3.0}, {4.0, 5.0, 6.0}, {7.0, 8.0, 9.0}};
+double[] out = UtilMethods.flattenMatrix(matrix);
+```
+
+###### Output: [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0]
+<br/>
+
 ### Reverse Array
 
 ###### Code
