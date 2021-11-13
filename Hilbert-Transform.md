@@ -7,7 +7,7 @@ We apply the Hilbert Transform on a real signal and to create an analytical sign
 ###### CODE
 ```
 Hilbert h = new Hilbert(signal);
-h.hilbertTransform();
+h.transform();
 double[][] analytical_signal = h.getOutput();
 ```
 
