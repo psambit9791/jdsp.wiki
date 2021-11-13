@@ -15,8 +15,8 @@ In this library, we are able to get all 4 variations:
 
 ###### CODE
 ```
-DiscreteFourier fft = new DiscreteFourier(signal);
-fft.dft();
+DiscreteFourier dft = new DiscreteFourier(signal);
+dft.transform();
 ```
 
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/transforms/dft/dft.png|alt=dft]]
@@ -24,22 +24,22 @@ fft.dft();
 ###### CODE
 ```
 boolean onlyPositive = true;
-double[] out = fft.returnAbsolute(onlyPositive); //Positive Absolute
+double[] out = dft.returnAbsolute(onlyPositive); //Positive Absolute
 ```
 
 ```
 boolean onlyPositive = true;
-double[] out = fft.returnFull(onlyPositive); //Positive Complex
+double[] out = dft.returnFull(onlyPositive); //Positive Complex
 ```
 
 ```
 boolean onlyPositive = false;
-double[] out = fft.returnAbsolute(onlyPositive); //Full Absolute
+double[] out = dft.returnAbsolute(onlyPositive); //Full Absolute
 ```
 
 ```
 boolean onlyPositive = false;
-double[] out = fft.returnFull(onlyPositive); //Full Complex
+double[] out = dft.returnFull(onlyPositive); //Full Complex
 ```
 
 <br/>
@@ -60,15 +60,15 @@ In this library, the IDFT works in 2 modes:
 ###### CODE
 ```
 // Automatically detects real and complex sequence and performs IDFT accordingly
-InverseDiscreteFourier transformer = new InverseDiscreteFourier(complexSequence); 
-transformer.idft();
+InverseDiscreteFourier idft = new InverseDiscreteFourier(complexSequence); 
+idft.transform();
 ```
 
 ###### CODE
 ```
-double[] outReal = transformer.getRealSignal(); //To get only the real component
-double[] outAbsolute = transformer.getAbsoluteSignal(); //To get the absolute value of the complex signal
-double[][] out = transformer.getComplexSignal(); // To get the complex signal
+double[] outReal = idft.getRealSignal(); //To get only the real component
+double[] outAbsolute = idft.getAbsoluteSignal(); //To get the absolute value of the complex signal
+double[][] out = idft.getComplexSignal(); // To get the complex signal
 ```
 
 The image shows the plot of the complex output. As you can see, the real component represents the original signal: ![\sin(40\pi t) + \frac{1}{2}\sin(400\pi t)](https://render.githubusercontent.com/render/math?math=%5Csin(40%5Cpi%20t)%20%2B%20%5Cfrac%7B1%7D%7B2%7D%5Csin(400%5Cpi%20t))
