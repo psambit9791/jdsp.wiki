@@ -3,14 +3,6 @@
 * [Home](https://github.com/psambit9791/jDSP/wiki)
 
 * **Filters**
-  - Adaptive Filters
-    + [Affine Projection](https://github.com/psambit9791/jDSP/wiki/Affine-Projection)
-    + [Generalised Normalised Gradient Descent](https://github.com/psambit9791/jDSP/wiki/Generalised-Normalised-Gradient-Descent)
-    + [Least Mean Squares](https://github.com/psambit9791/jDSP/wiki/Least-Mean-Squares)
-    + [Normalised Least Mean Squares](https://github.com/psambit9791/jDSP/wiki/Normalised-Least-Mean-Squares)
-    + [Reduced Least Squares](https://github.com/psambit9791/jDSP/wiki/Reduced-Least-Squares)
-    + [Sign-Sign Least Mean Squares](https://github.com/psambit9791/jDSP/wiki/Sign-Sign-Least-Mean-Squares)
-    + [Normalised Sign-Sign Least Mean Squares](https://github.com/psambit9791/jDSP/wiki/Normalised-Sign-Sign-Least-Mean-Squares)
   - IIR Filters
     + [Butterworth Filter](https://github.com/psambit9791/jDSP/wiki/Butterworth-Filter)
     + [Chebyshev Filter](https://github.com/psambit9791/jDSP/wiki/Chebyshev-Filter)
@@ -23,6 +15,14 @@
     + [Median Filter](https://github.com/psambit9791/jDSP/wiki/Median-Filter)
     + [Savitzky-Golay Filter](https://github.com/psambit9791/jDSP/wiki/Savitzky-Golay-Filter)
     + [Wiener Filter](https://github.com/psambit9791/jDSP/wiki/Wiener-Filter)
+  - Adaptive Filters
+    + [Affine Projection](https://github.com/psambit9791/jDSP/wiki/Affine-Projection)
+    + [Generalised Normalised Gradient Descent](https://github.com/psambit9791/jDSP/wiki/Generalised-Normalised-Gradient-Descent)
+    + [Least Mean Squares](https://github.com/psambit9791/jDSP/wiki/Least-Mean-Squares)
+    + [Normalised Least Mean Squares](https://github.com/psambit9791/jDSP/wiki/Normalised-Least-Mean-Squares)
+    + [Reduced Least Squares](https://github.com/psambit9791/jDSP/wiki/Reduced-Least-Squares)
+    + [Sign-Sign Least Mean Squares](https://github.com/psambit9791/jDSP/wiki/Sign-Sign-Least-Mean-Squares)
+    + [Normalised Sign-Sign Least Mean Squares](https://github.com/psambit9791/jDSP/wiki/Normalised-Sign-Sign-Least-Mean-Squares)
 * **Signals**
   - [Detrend](https://github.com/psambit9791/jDSP/wiki/Detrend)
   - [Smooth](https://github.com/psambit9791/jDSP/wiki/Smooth)
