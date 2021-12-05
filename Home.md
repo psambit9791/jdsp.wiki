@@ -52,7 +52,9 @@ This Wiki provides a guideline on using the different tools available in the lib
   + [Convolution/Cross-Correlation](https://github.com/psambit9791/jDSP/wiki/Convolution-&-Cross-Correlation)
   + [Generate](https://github.com/psambit9791/jDSP/wiki/Generate)
 - Transformations
-  + [Fourier Transforms](https://github.com/psambit9791/jDSP/wiki/Fourier-Transforms)  
+  + [Fourier Transforms](https://github.com/psambit9791/jDSP/wiki/Fourier-Transforms) 
+  + [Short-Time Fourier Transforms](https://github.com/psambit9791/jDSP/wiki/Short-Time-Fourier-Transforms)
+  + [Continuous Wavelet Transforms](https://github.com/psambit9791/jDSP/wiki/Continuous-Wavelet-Transforms) 
   + [Hilbert Transform](https://github.com/psambit9791/jDSP/wiki/Hilbert-Transform)
   + [Principal Component Analysis](https://github.com/psambit9791/jDSP/wiki/Principal-Component-Analysis)
 - Peak Detection
