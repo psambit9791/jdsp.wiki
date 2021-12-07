@@ -6,7 +6,10 @@
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/adaptive/AP.png|alt=median]]
 
 The parameters for this filter are as follows:
-* Window Size ⇨ 7
+* Order ⇨ 3 [The projection order for the filter]
+* Learning Rate (mu) ⇨ 0.25 [The learning rate to determine how fast the adaptive filter updates the filter weights]
+* Initial Offset Covariance (eps) ⇨ 0.001
+* Length ⇨ 20 [Number of taps in the filter]
 
 ###### Code
 ```  
