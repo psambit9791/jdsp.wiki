@@ -1,12 +1,12 @@
 ###### The examples provided here use a sinusoid signal mixed with Gaussian noise.
 
 
-## Least Mean Squared Adaptive Filter
+## Least Mean Squares Adaptive Filter
 
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/adaptive/LMS.png|alt=lms]]
 
 The parameters for this filter are as follows:
-* Learning Rate (mu) ⇨ 0.25 [The learning rate to determine how fast the adaptive filter updates the filter weights]
+* Learning Rate (mu) ⇨ 0.1 [The learning rate to determine how fast the adaptive filter updates the filter weights]
 * Length ⇨ 20 [Number of taps in the filter]
 
 ###### Code
