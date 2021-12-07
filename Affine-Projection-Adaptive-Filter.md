@@ -3,7 +3,7 @@
 
 ## Affine Projection Adaptive Filter
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/adaptive/AP.png|alt=median]]
+[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/adaptive/AP.png|alt=ap]]
 
 The parameters for this filter are as follows:
 * Order ⇨ 3 [The projection order for the filter]
