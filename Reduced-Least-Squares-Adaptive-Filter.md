@@ -12,7 +12,8 @@ The parameters for this filter are as follows:
 
 ###### Code
 ```  
-double mu = 0.1;
+double mu = 0.5;
+double eps = 0.25;
 int length = 20;
 
 RLS filt1 = new RLS(length, mu, eps, RLS.WeightsFillMethod.ZEROS); // Initialising weights to zero
