@@ -1,7 +1,7 @@
 ###### The examples provided here use a sinusoid signal mixed with Gaussian noise.
 
 
-## Normalised Least Mean Squared Adaptive Filter
+## Normalised Least Mean Squares Adaptive Filter
 
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/adaptive/NLMS.png|alt=nlms]]
 
