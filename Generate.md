@@ -7,6 +7,8 @@ The **Generate** class helps to generate waveforms for certain periodic function
 6. Unit Impulse
 7. Morlet Wavelet
 8. Ricker Wavelet
+9. Paul Wavelet
+10. Chirp Signal
 
 All the signals generated here have a **sampling frequency** of **100Hz** and **signal frequency** of **10Hz**.
 
