@@ -46,7 +46,7 @@ double[][] out = dft.getComplex2D(onlyPositive); //Full Complex
 
 <br/>
 
-## Inverse Discrete Fourier Transform
+## Inverse Fourier Transform
 
 We apply the Inverse Discrete Fourier Transform to a complex sequence to reconstruct the original signal. This process also generate a signal with a real and an imaginary component.
 
