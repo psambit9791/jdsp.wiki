@@ -103,3 +103,27 @@ int points = 100;
 double width = 4; 
 double[] out = gp.generateRicker(points, width);
 ```
+
+#### Paul Wavelet
+[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/ricker.png|alt=paul]]
+
+###### Code
+```
+int Fs = 100;
+Generate gp = new Generate(0, 1, Fs);
+int order = 4;
+int width = 11; 
+double[] out = gp.generatePaul(order, width);
+```
+
+#### Paul Wavelet
+[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/chirp.png|alt=chirp]]
+
+###### Code
+```
+int Fs = 100;
+Generate gp = new Generate(0, 1, Fs);
+double f0 = 0;
+double f1 = 10;
+double[] out = gp.generateChirp(f0, f1);
+```
