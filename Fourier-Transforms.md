@@ -3,10 +3,10 @@
 We apply the Discrete Fourier Transform to decompose the signal and represent it as a sum of periodic components. On decomposition we get a real component and an imaginary component. For DFT on real signals, the frequencies are mirrored around the centre.
 
 In this library, we are able to get all 4 variations:
-* Positive Absolute Values
-* Positive Complex Values
-* Full Absolute Values
-* Full Complex Values
+* Only Magnitude
+* Only Phase (in Radians/Degrees)
+* Magnitude and Phase (in Radians/Degrees)
+* Complex Signal
 
 ###### The examples provided here use this signal: 
 ![\sin(40\pi t) + \frac{1}{2}\sin(400\pi t)](https://render.githubusercontent.com/render/math?math=%5Csin(40%5Cpi%20t)%20%2B%20%5Cfrac%7B1%7D%7B2%7D%5Csin(400%5Cpi%20t))
