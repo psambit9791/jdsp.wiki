@@ -1,4 +1,4 @@
-## Discrete & Fast Fourier Transform
+## Discrete Fourier Transform
 
 We apply the Discrete Fourier Transform to decompose the signal and represent it as a sum of periodic components. On decomposition we get a real component and an imaginary component. For DFT on real signals, the frequencies are mirrored around the centre.
 
