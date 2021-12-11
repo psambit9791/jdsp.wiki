@@ -23,7 +23,7 @@ double rippleVal = 60.0;
 double[] cutoff = {10.0};
 
 FIRWin1 fw = new FIRWin1(rippleVal, width, samplingRate);
-double[] outCoeffs = fw.computeCoefficients(cutoff, "lowpass", true);
+double[] outCoeffs = fw.computeCoefficients(cutoff, FIRWin1.FIRfilterType.LOWPASS, true);
 double[] filteredX = fw.firfilter(outCoeffs, signal);
 ```  
 
@@ -43,7 +43,7 @@ int taps = 5;
 double[] cutoff = {10.0};
 
 FIRWin1 fw = new FIRWin1(taps, width, samplingRate);
-double[] outCoeffs = fw.computeCoefficients(cutoff, "lowpass", true);
+double[] outCoeffs = fw.computeCoefficients(cutoff, FIRWin1.FIRfilterType.LOWPASS, true);
 double[] filteredX = fw.firfilter(outCoeffs, signal);
 ```  
 
@@ -65,7 +65,7 @@ double rippleVal = 60.0;
 double[] cutoff = {10.0};
 
 FIRWin1 fw = new FIRWin1(rippleVal, width, samplingRate);
-double[] outCoeffs = fw.computeCoefficients(cutoff, "highpass", true);
+double[] outCoeffs = fw.computeCoefficients(cutoff, FIRWin1.FIRfilterType.HIGHPASS, true);
 double[] filteredX = fw.firfilter(outCoeffs, signal);
 ```  
 
@@ -85,7 +85,7 @@ int taps = 5;
 double[] cutoff = {10.0};
 
 FIRWin1 fw = new FIRWin1(taps, width, samplingRate);
-double[] outCoeffs = fw.computeCoefficients(cutoff, "highpass", true);
+double[] outCoeffs = fw.computeCoefficients(cutoff, FIRWin1.FIRfilterType.HIGHPASS, true);
 double[] filteredX = fw.firfilter(outCoeffs, signal);
 ```  
 
@@ -107,7 +107,7 @@ double rippleVal = 60.0;
 double[] cutoff = {1.0, 10.0};
 
 FIRWin1 fw = new FIRWin1(rippleVal, width, samplingRate);
-double[] outCoeffs = fw.computeCoefficients(cutoff, "bandpass", true);
+double[] outCoeffs = fw.computeCoefficients(cutoff, FIRWin1.FIRfilterType.BANDPASS, true);
 double[] filteredX = fw.firfilter(outCoeffs, signal);
 ```  
 
@@ -127,7 +127,7 @@ int taps = 5;
 double[] cutoff = {1.0, 10.0};
 
 FIRWin1 fw = new FIRWin1(taps, width, samplingRate);
-double[] outCoeffs = fw.computeCoefficients(cutoff, "bandpass", true);
+double[] outCoeffs = fw.computeCoefficients(cutoff, FIRWin1.FIRfilterType.BANDPASS, true);
 double[] filteredX = fw.firfilter(outCoeffs, signal);
 ```  
 
@@ -149,7 +149,7 @@ double rippleVal = 60.0;
 double[] cutoff = {1.0, 10.0};
 
 FIRWin1 fw = new FIRWin1(rippleVal, width, samplingRate);
-double[] outCoeffs = fw.computeCoefficients(cutoff, "bandstop", true);
+double[] outCoeffs = fw.computeCoefficients(cutoff, FIRWin1.FIRfilterType.BANDSTOP, true);
 double[] filteredX = fw.firfilter(outCoeffs, signal);
 ```  
 
@@ -169,7 +169,7 @@ int taps = 5;
 double[] cutoff = {1.0, 10.0};
 
 FIRWin1 fw = new FIRWin1(taps, width, samplingRate);
-double[] outCoeffs = fw.computeCoefficients(cutoff, "bandstop", true);
+double[] outCoeffs = fw.computeCoefficients(cutoff, FIRWin1.FIRfilterType.BANDSTOP, true);
 double[] filteredX = fw.firfilter(outCoeffs, signal);
 ```  
 
@@ -194,7 +194,7 @@ double rippleVal = 60.0;
 double[] cutoff = {1.0, 2.5, 7.5, 10.0};
 
 FIRWin1 fw = new FIRWin1(rippleVal, width, samplingRate);
-double[] outCoeffs = fw.computeCoefficients(cutoff, "multibandpass", true);
+double[] outCoeffs = fw.computeCoefficients(cutoff, FIRWin1.FIRfilterType.MULTIBANDPASS, true);
 double[] filteredX = fw.firfilter(outCoeffs, signal);
 ```  
 
@@ -214,7 +214,7 @@ int taps = 5;
 double[] cutoff = {1.0, 2.5, 7.5, 10.0};
 
 FIRWin1 fw = new FIRWin1(taps, width, samplingRate);
-double[] outCoeffs = fw.computeCoefficients(cutoff, "multibandpass", true);
+double[] outCoeffs = fw.computeCoefficients(cutoff, FIRWin1.FIRfilterType.MULTIBANDPASS, true);
 double[] filteredX = fw.firfilter(outCoeffs, signal);
 ```  
 
@@ -239,7 +239,7 @@ double rippleVal = 60.0;
 double[] cutoff = {1.0, 2.5, 7.5, 10.0};
 
 FIRWin1 fw = new FIRWin1(rippleVal, width, samplingRate);
-double[] outCoeffs = fw.computeCoefficients(cutoff, "multibandstop", true);
+double[] outCoeffs = fw.computeCoefficients(cutoff, FIRWin1.FIRfilterType.MULTIBANDSTOP, true);
 double[] filteredX = fw.firfilter(outCoeffs, signal);
 ```  
 
@@ -259,6 +259,6 @@ int taps = 5;
 double[] cutoff = {1.0, 2.5, 7.5, 10.0};
 
 FIRWin1 fw = new FIRWin1(taps, width, samplingRate);
-double[] outCoeffs = fw.computeCoefficients(cutoff, "multibandstop", true);
+double[] outCoeffs = fw.computeCoefficients(cutoff, FIRWin1.FIRfilterType.MULTIBANDSTOP, true);
 double[] filteredX = fw.firfilter(outCoeffs, signal);
 ```  
