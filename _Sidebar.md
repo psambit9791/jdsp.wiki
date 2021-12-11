@@ -29,6 +29,7 @@
   - [Decimate](https://github.com/psambit9791/jDSP/wiki/Decimate)
   - [Resample](https://github.com/psambit9791/jDSP/wiki/Resample)
   - [Convolution/Cross-Correlation](https://github.com/psambit9791/jDSP/wiki/Convolution-&-Cross-Correlation)
+  - [Deconvolution](https://github.com/psambit9791/jDSP/wiki/Deconvolution)
   - [Generate](https://github.com/psambit9791/jDSP/wiki/Generate)
 * **Transformations**
   - [Fourier Transforms](https://github.com/psambit9791/jDSP/wiki/Fourier-Transforms)
