@@ -17,7 +17,7 @@ In this library, we are able to get all 4 variations:
 ```
 Fourier dft = new DiscreteFourier(signal); //Works well for short signals (<200 points)
 OR
-Fourier dft = new FaseFourier(signal); //Works well for longer signals (>200 points)
+Fourier dft = new FastFourier(signal); //Works well for longer signals (>200 points)
 dft.transform();
 ```
 
@@ -26,22 +26,22 @@ dft.transform();
 ###### CODE
 ```
 boolean onlyPositive = true;
-double[] out = dft.returnAbsolute(onlyPositive); //Positive Absolute
+double[] out = dft.getMagnitude(onlyPositive); //Positive Absolute
 ```
 
 ```
 boolean onlyPositive = true;
-double[] out = dft.returnFull(onlyPositive); //Positive Complex
+double[][] out = dft.getComplex2D(onlyPositive); //Positive Complex
 ```
 
 ```
 boolean onlyPositive = false;
-double[] out = dft.returnAbsolute(onlyPositive); //Full Absolute
+double[] out = dft.getMagnitude(onlyPositive); //Full Absolute
 ```
 
 ```
 boolean onlyPositive = false;
-double[] out = dft.returnFull(onlyPositive); //Full Complex
+double[][] out = dft.getComplex2D(onlyPositive); //Full Complex
 ```
 
 <br/>
@@ -70,9 +70,9 @@ idft.transform();
 
 ###### CODE
 ```
-double[] outReal = idft.getRealSignal(); //To get only the real component
-double[] outAbsolute = idft.getAbsoluteSignal(); //To get the absolute value of the complex signal
-double[][] out = idft.getComplexSignal(); // To get the complex signal
+double[] outReal = idft.getReal(); //To get only the real component
+double[] outAbsolute = idft.getMagnitude(); //To get the absolute value of the complex signal
+double[][] out = idft.getComplex2D(); // To get the complex signal
 ```
 
 The image shows the plot of the complex output. As you can see, the real component represents the original signal: ![\sin(40\pi t) + \frac{1}{2}\sin(400\pi t)](https://render.githubusercontent.com/render/math?math=%5Csin(40%5Cpi%20t)%20%2B%20%5Cfrac%7B1%7D%7B2%7D%5Csin(400%5Cpi%20t))
