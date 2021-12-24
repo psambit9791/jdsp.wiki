@@ -118,7 +118,7 @@ int width = 11;
 double[] out = gp.generatePaul(order, width);
 ```
 
-#### Paul Wavelet
+#### Chirp Signal
 [[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/chirp.png|alt=chirp]]
 
 ###### Code
