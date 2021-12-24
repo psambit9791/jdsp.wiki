@@ -107,7 +107,7 @@ double[] out = gp.generateRicker(points, width);
 ```
 
 #### Paul Wavelet
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/ricker.png|alt=paul]]
+[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/paul.png|alt=paul]]
 
 ###### Code
 ```
