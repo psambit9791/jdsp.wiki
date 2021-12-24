@@ -45,19 +45,18 @@ double[] signal = d2.deconvolve(mode);
 
 Works similar to real deconvolution. However, for complex deconvolution, the input "convolved signal" has to be complex. The output maybe a complex or a real signal. Hence, two getOutput functions are available; depending on the datatype, the relevant function will work, the other one will throw an error if called.
 
-###### Signal used: [2.2+2.2j, 2.3-6.7j, 15.9+4.94j, 10.7-23.88j, 16.45-3.01j]
-###### Kernel used: [1, 0, 1, 0.5]
+###### Complex Convolved Signal: [2.2+2.2j, 2.3-6.7j, 15.9+4.94j, 10.7-23.88j, 16.45-3.01j]
+###### Kernel: [1, 0, 1, 0.5]
 
 ###### Code
 ```
 mode = "same";
-Complex[] sg = UtilMethods.matToComplex(complexSignal);
-Complex[] krn = UtilMethods.matToComplex(complexKernel);
-ComplexDeconvolution dc1 = new ComplexDeconvolution(sg, krn);
+Complex[] cConv = UtilMethods.matToComplex(complexConvolved);
+ComplexDeconvolution dc1 = new ComplexDeconvolution(cConv, kernel);
 dc1.convolve(mode)
-double[][] out = UtilMethods.complexTo2D(dc1.getComplexOutput());
+double[][] signal = UtilMethods.complexTo2D(dc1.getComplexOutput());
 ```  
 
-###### Output: [-1.6+2.4j, 2.2+2.2j, 3.9-9.1j, 14.5+1.54j, 5.7-15.88j]
+###### Recovered Signal: [-1.6+2.4j, 2.2+2.2j, 3.9-9.1j, 14.5+1.54j, 5.7-15.88j]
 
 <br> 
