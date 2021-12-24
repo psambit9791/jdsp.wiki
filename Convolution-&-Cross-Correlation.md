@@ -38,19 +38,19 @@ The parameters for this filter are as follows:
 
 <br/>
 
-###### Signal used: [2.2+2.2j, 2.3-6.7j, 15.9+4.94j, 10.7-23.88j, 16.45-3.01j]
-###### Kernel used: [1, 0, 1, 0.5]
+###### Signal used: [1+2j, 2+2j, 3-3j, 4+1j, 5-4j]
+###### Kernel used: [1+2j, 2+4j, 5-2j, 4+7j]
 
 ###### Code
 ```
-mode = "same";
+mode = "full";
 Complex[] sg = UtilMethods.matToComplex(this.complexSignal);
 Complex[] krn = UtilMethods.matToComplex(this.complexKernel);
 ComplexConvolution c1 = new ComplexConvolution(sg, krn);
 double[][] out = UtilMethods.complexTo2D(c1.convolve(mode));
 ```  
 
-###### Output: [-1.6+2.4j, 2.2+2.2j, 3.9-9.1j, 14.5+1.54j, 5.7-15.88j]
+###### Output: [-3+4j, -8+14j, 14+23j, 24+36j, 20+25j, 81+18j, 26+2j, 48+19j]
 
 <br/>
 
