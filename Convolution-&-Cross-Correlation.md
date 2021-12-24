@@ -1,4 +1,4 @@
-## Convolution
+## Real Convolution
 
 Convolution works in 3 modes:
 1. **Full**: This returns the convolution at each point of overlap between kernel and signal.
