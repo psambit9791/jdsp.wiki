@@ -51,8 +51,8 @@ Works similar to real deconvolution. However, for complex deconvolution, the inp
 ###### Code
 ```
 mode = "same";
-Complex[] sg = UtilMethods.matToComplex(this.complexSignal);
-Complex[] krn = UtilMethods.matToComplex(this.complexKernel);
+Complex[] sg = UtilMethods.matToComplex(complexSignal);
+Complex[] krn = UtilMethods.matToComplex(complexKernel);
 ComplexDeconvolution dc1 = new ComplexDeconvolution(sg, krn);
 dc1.convolve(mode)
 double[][] out = UtilMethods.complexTo2D(dc1.getComplexOutput());
