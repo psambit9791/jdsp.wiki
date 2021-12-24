@@ -44,8 +44,8 @@ The parameters for this filter are as follows:
 ###### Code
 ```
 mode = "full";
-Complex[] sg = UtilMethods.matToComplex(this.complexSignal);
-Complex[] krn = UtilMethods.matToComplex(this.complexKernel);
+Complex[] sg = UtilMethods.matToComplex(complexSignal);
+Complex[] krn = UtilMethods.matToComplex(complexKernel);
 ComplexConvolution c1 = new ComplexConvolution(sg, krn);
 double[][] out = UtilMethods.complexTo2D(c1.convolve(mode));
 ```  
