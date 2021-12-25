@@ -15,9 +15,9 @@ In this library, we are able to get all 4 variations:
 
 ###### CODE
 ```
-Fourier dft = new DiscreteFourier(signal); //Works well for short signals (<200 points)
+_Fourier dft = new DiscreteFourier(signal); //Works well for short signals (<200 points)
 OR
-Fourier dft = new FastFourier(signal); //Works well for longer signals (>200 points)
+_Fourier dft = new FastFourier(signal); //Works well for longer signals (>200 points)
 dft.transform();
 ```
 
@@ -62,9 +62,9 @@ In this library, the IDFT works in 2 modes:
 ###### CODE
 ```
 // Automatically detects real and complex sequence and performs IDFT accordingly
-InverseFourier idft = new InverseDiscreteFourier(complexSequence); //When DFT is performed using DiscreteFourier
+_InverseFourier idft = new InverseDiscreteFourier(complexSequence); //When DFT is performed using DiscreteFourier
 OR
-InverseFourier idft = new InverseFastFourier(complexSequence); //When DFT is performed using FasrFourier
+_InverseFourier idft = new InverseFastFourier(complexSequence); //When DFT is performed using FasrFourier
 idft.transform();
 ```
 
