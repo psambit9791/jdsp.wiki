@@ -1,4 +1,4 @@
-The Silence class aim to provide two key functionalities:
+The Silence class aims to provide two key functionalities:
 - Silence Detection
 - Splitting by Silence
 
