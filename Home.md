@@ -50,15 +50,17 @@ This Wiki provides a guideline on using the different tools available in the lib
   + [Convolution/Cross-Correlation](https://github.com/psambit9791/jdsp/wiki/Convolution-&-Cross-Correlation)
   + [Deconvolution](https://github.com/psambit9791/jdsp/wiki/Deconvolution)
   + [Generate](https://github.com/psambit9791/jdsp/wiki/Generate)
+- Peak Detection
+  + [Peak & Trough Detection and Filtering](https://github.com/psambit9791/jdsp/wiki/Peak-&-Trough-Detection-and-Filtering)
+  + [Spike Detection and Filtering](https://github.com/psambit9791/jdsp/wiki/Spike-Detection-and-Filtering)
 - Transformations
   + [Fourier Transforms](https://github.com/psambit9791/jdsp/wiki/Fourier-Transforms) 
   + [Short-Time Fourier Transforms](https://github.com/psambit9791/jdsp/wiki/Short-Time-Fourier-Transforms)
   + [Continuous Wavelet Transforms](https://github.com/psambit9791/jdsp/wiki/Continuous-Wavelet-Transforms) 
   + [Hilbert Transform](https://github.com/psambit9791/jdsp/wiki/Hilbert-Transform)
   + [Principal Component Analysis](https://github.com/psambit9791/jdsp/wiki/Principal-Component-Analysis)
-- Peak Detection
-  + [Peak & Trough Detection and Filtering](https://github.com/psambit9791/jdsp/wiki/Peak-&-Trough-Detection-and-Filtering)
-  + [Spike Detection and Filtering](https://github.com/psambit9791/jdsp/wiki/Spike-Detection-and-Filtering)
+* **Speech**
+  - [Silence Detection](https://github.com/psambit9791/jDSP/wiki/Silence-Detection)
 - Windowing
   + [Boxcar](https://github.com/psambit9791/jdsp/wiki/Boxcar-Window)
   + [General Cosine](https://github.com/psambit9791/jdsp/wiki/General-Cosine-Window)
