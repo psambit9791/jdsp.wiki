@@ -8,6 +8,8 @@ We apply the Hilbert Transform on a real signal and to create an analytical sign
 ```
 Hilbert h = new Hilbert(signal);
 h.transform();
+// OR
+h.transform(true); //To use DFT instead of FFT
 double[][] analytical_signal = h.getOutput();
 ```
 
