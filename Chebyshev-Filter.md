@@ -20,8 +20,8 @@ double rippleFactor = 1; //maximum ripple allowed below unity gain
 int Fs = 100; //Sampling Frequency in Hz  
 int order = 4; //order of the filter  
 int cutOff = 9; //Cut-off Frequency  
-Chebyshev flt = new Chebyshev(signal, Fs, filterType, rippleFactor); //signal is of type double[]  
-double[] result = flt.lowPassFilter(order, cutOff); //get the result after filtering  
+Chebyshev flt = new Chebyshev(Fs, filterType, rippleFactor); //signal is of type double[]  
+double[] result = flt.lowPassFilter(signal, order, cutOff); //get the result after filtering  
 ```  
 
 #### High-Pass Filter
@@ -38,8 +38,8 @@ double rippleFactor = 1; //maximum ripple allowed below unity gain
 int Fs = 100; //Sampling Frequency in Hz  
 int order = 4; //order of the filter  
 int cutOff = 29; //Cut-off Frequency  
-Chebyshev flt = new Chebyshev(signal, Fs, filterType, rippleFactor); //signal is of type double[]  
-double[] result = flt.highPassFilter(order, cutOff); //get the result after filtering  
+Chebyshev flt = new Chebyshev(Fs, filterType, rippleFactor); //signal is of type double[]  
+double[] result = flt.highPassFilter(signal, order, cutOff); //get the result after filtering  
 ```    
 
 #### Band-Pass Filter
@@ -58,8 +58,8 @@ int Fs = 100; //Sampling Frequency in Hz
 int order = 4; //order of the filter  
 int lowCutOff = 12; //Lower Cut-off Frequency  
 int highCutOff = 18; //Higher Cut-off Frequency  
-Chebyshev flt = new Chebyshev(signal, Fs, filterType, rippleFactor); //signal is of type double[]  
-double[] result = flt.bandPassFilter(order, lowCutOff, highCutOff); //get the result after filtering
+Chebyshev flt = new Chebyshev(Fs, filterType, rippleFactor); //signal is of type double[]  
+double[] result = flt.bandPassFilter(signal, order, lowCutOff, highCutOff); //get the result after filtering
 ```  
 
 #### Band-Stop Filter
@@ -78,8 +78,8 @@ int Fs = 100; //Sampling Frequency in Hz
 int order = 4; //order of the filter  
 int lowCutOff = 7; //Lower Cut-off Frequency  
 int highCutOff = 28; //Higher Cut-off Frequency  
-Chebyshev flt = new Chebyshev(signal, Fs, filterType, rippleFactor); //signal is of type double[]  
-double[] result = flt.bandStopFilter(order, lowCutOff, highCutOff); //get the result after filtering  
+Chebyshev flt = new Chebyshev(Fs, filterType, rippleFactor); //signal is of type double[]  
+double[] result = flt.bandStopFilter(signal, order, lowCutOff, highCutOff); //get the result after filtering  
 ```
 
 
@@ -102,8 +102,8 @@ double rippleFactor = 1; //maximum ripple allowed below unity gain
 int Fs = 100; //Sampling Frequency in Hz  
 int order = 4; //order of the filter  
 int cutOff = 9; //Cut-off Frequency  
-Chebyshev flt = new Chebyshev(signal, Fs, filterType, rippleFactor); //signal is of type double[]  
-double[] result = flt.lowPassFilter(order, cutOff); //get the result after filtering  
+Chebyshev flt = new Chebyshev(Fs, filterType, rippleFactor); //signal is of type double[]  
+double[] result = flt.lowPassFilter(signal, order, cutOff); //get the result after filtering  
 ```  
 
 #### High-Pass Filter
@@ -120,8 +120,8 @@ double rippleFactor = 1; //maximum ripple allowed below unity gain
 int Fs = 100; //Sampling Frequency in Hz  
 int order = 4; //order of the filter  
 int cutOff = 29; //Cut-off Frequency  
-Chebyshev flt = new Chebyshev(signal, Fs, filterType, rippleFactor); //signal is of type double[]  
-double[] result = flt.highPassFilter(order, cutOff); //get the result after filtering  
+Chebyshev flt = new Chebyshev(Fs, filterType, rippleFactor); //signal is of type double[]  
+double[] result = flt.highPassFilter(signal, order, cutOff); //get the result after filtering  
 ```    
 
 #### Band-Pass Filter
@@ -140,8 +140,8 @@ int Fs = 100; //Sampling Frequency in Hz
 int order = 4; //order of the filter  
 int lowCutOff = 12; //Lower Cut-off Frequency  
 int highCutOff = 18; //Higher Cut-off Frequency  
-Chebyshev flt = new Chebyshev(signal, Fs, filterType, rippleFactor); //signal is of type double[]  
-double[] result = flt.bandPassFilter(order, lowCutOff, highCutOff); //get the result after filtering
+Chebyshev flt = new Chebyshev(Fs, filterType, rippleFactor); //signal is of type double[]  
+double[] result = flt.bandPassFilter(signal, order, lowCutOff, highCutOff); //get the result after filtering
 ```  
 
 #### Band-Stop Filter
@@ -160,6 +160,6 @@ int Fs = 100; //Sampling Frequency in Hz
 int order = 4; //order of the filter  
 int lowCutOff = 7; //Lower Cut-off Frequency  
 int highCutOff = 28; //Higher Cut-off Frequency  
-Chebyshev flt = new Chebyshev(signal, Fs, filterType, rippleFactor); //signal is of type double[]  
-double[] result = flt.bandStopFilter(order, lowCutOff, highCutOff); //get the result after filtering  
+Chebyshev flt = new Chebyshev(Fs, filterType, rippleFactor); //signal is of type double[]  
+double[] result = flt.bandStopFilter(signal, order, lowCutOff, highCutOff); //get the result after filtering  
 ```
