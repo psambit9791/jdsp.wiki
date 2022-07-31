@@ -2,7 +2,7 @@ The Silence class aims to provide two key functionalities:
 - Silence Detection
 - Splitting by Silence
 
-#### Silence Detection
+### Silence Detection
 Given an audio file (read using WAV class), this identifies all the segments of silence within the audio segment.
 
 ###### Code
@@ -21,7 +21,7 @@ int[][] silences_ms = s1.getSilence(true); //segment boundaries in milliseconds
 int[][] silences_indices = s1.getSilence(); //segment boundaries as indices
 ``` 
 
-#### Splitting by Silence
+### Splitting by Silence
 After segments of silence are detected, the original audio can be split into segments which do not contain any silence.
 
 This has to be done after silent segments have been detected.
