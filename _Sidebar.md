@@ -41,7 +41,7 @@
   - [Hilbert Transform](https://github.com/psambit9791/jDSP/wiki/Hilbert-Transform)
   - [Principal Component Analysis](https://github.com/psambit9791/jDSP/wiki/Principal-Component-Analysis)
 * **Speech**
-  - [Silence Detection](https://github.com/psambit9791/jDSP/wiki/Silence-Detection)
+  - [Silence](https://github.com/psambit9791/jDSP/wiki/Silence)
 * **Windowing**
   - [Boxcar](https://github.com/psambit9791/jDSP/wiki/Boxcar-Window)
   - [General Cosine](https://github.com/psambit9791/jDSP/wiki/General-Cosine-Window)
