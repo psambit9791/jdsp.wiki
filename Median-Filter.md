@@ -11,6 +11,6 @@ The parameters for this filter are as follows:
 ###### Code
 ```  
 int windowSize = 7; //can be anything less than length of signal  
-MedianFilter mf = new MedianFilter(windowSize); //signal is of type double[]  
+MedianFilter mf = new MedianFilter(windowSize);
 double[] out = mf.filter(signal); //get the result after filtering  
 ```  
