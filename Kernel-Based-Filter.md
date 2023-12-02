@@ -10,7 +10,7 @@ This page explains the usage of all these filters in the context of this library
 
 ## Median Filter
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/median/median.png|alt=median]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/filters/median/median.png|alt=median]]
 
 The parameters for this filter are as follows:
 * Window Size ⇨ 7
@@ -26,7 +26,7 @@ double[] out = mf.filter(); //get the result after filtering
 
 ## Savitzky–Golay Filter
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/savgol/savgol.png|alt=savgol]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/filters/savgol/savgol.png|alt=savgol]]
 
 The parameters for this filter are as follows:
 * Mode ⇨ [pad | **signal** | pad]
@@ -56,7 +56,7 @@ double[] out = s1.filter(mode); //get the result after filtering
 
 ## Wiener Filter
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/wiener/wiener.png|alt=wiener]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/filters/wiener/wiener.png|alt=wiener]]
 
 The parameters for this filter are as follows:
 * Window Size ⇨ 7

@@ -2,7 +2,7 @@ We apply the Hilbert Transform on a real signal and to create an analytical sign
 
 ###### The examples provided here use this signal: Gaussian Pulse with a Central Frequency of 5 Hz samples at 150 Hz.
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/transforms/hilbert/signal.png|alt=signal]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/hilbert/signal.png|alt=signal]]
 
 ###### CODE
 ```
@@ -15,14 +15,14 @@ double[][] analytical_signal = h.getOutput();
 
 #### OUTPUTS
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/transforms/hilbert/amplitude_env.png|alt=amplitude_env]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/hilbert/amplitude_env.png|alt=amplitude_env]]
 
 ###### CODE
 ```
 double[] envelope = h.getAmplitudeEnvelope();
 ```
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/transforms/hilbert/phase_freq.png|alt=phase_freq]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/hilbert/phase_freq.png|alt=phase_freq]]
 
 ###### CODE
 ```

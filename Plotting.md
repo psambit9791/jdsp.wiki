@@ -105,4 +105,4 @@ fig.saveAsPNG(outputFileName);
 
 ### OUTPUT:
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal.png|alt=plotting]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/signal.png|alt=plotting]]

@@ -8,7 +8,7 @@ In this library, we are able to identify spikes and filter them based on these p
 * **Max Height of Spike**: The prominence of a peak computed as the maximum of the 2 neighbouring trough on the left and right.
 
 This diagram provides a explanation regarding the properties mentioned above.
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/spike_detect.png|alt=signal]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/peaks/spike_detect.png|alt=signal]]
 
 ###### The examples provided here use this signal: 
 ```
@@ -17,7 +17,7 @@ Smooth sObj = new Smooth(data, 15, "rectangular");
 double[] ecgSignal = sObj.smoothSignal("same");
 ```
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/signal.png|alt=signal]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/peaks/signal.png|alt=signal]]
 
 
 ## Spike Detection
@@ -61,7 +61,7 @@ outMinSpike: [0.278, 0.107, 0.598, 0.003, 0.165, 0.08 , 0.629, 0.016, 0.215,
                 0.826, 0.003, 0.001, 0.002]
 ```
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/spikes_all.png|alt=spikes]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/peaks/spikes_all.png|alt=spikes]]
 <br/>
 
 ## Spike Filtering
@@ -70,7 +70,7 @@ Spike Filtering can be done using thresholds on the existing properties.
 
 #### Left & Right Height Filter
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/filtered_spike_1.png|alt=fspikes1]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/peaks/filtered_spike_1.png|alt=fspikes1]]
 
 ```
 int[] outLeftFilter = out.filterByProperty(0.5, 5.0, "left");
@@ -85,7 +85,7 @@ outRightFilter = [93, 257, 415, 575, 747, 928]
 
 #### Mean Height Filter
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/filtered_spike_2.png|alt=fspikes1]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/peaks/filtered_spike_2.png|alt=fspikes1]]
 
 ```
 int[] outMeanFilter = out.filterByProperty(0.5, 5.0, "mean");
@@ -98,7 +98,7 @@ outMeanFilter = [93, 257, 415, 575, 747, 928]
 
 #### Maximum & Minimum Height Filter
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/filtered_spike_3.png|alt=fspikes1]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/peaks/filtered_spike_3.png|alt=fspikes1]]
 
 ```
 int[] outMaxFilter = out.filterByProperty(0.5, 5.0, "max");

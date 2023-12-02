@@ -6,7 +6,7 @@ Outputs are generated for a spline with 201 points for a signal with 41 points -
 **getValue()** accepts one argument - a monotonically increasing interval with the same extremes as *x* but with different samples.
 
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/splines/b4.png|alt=b4]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/splines/b4.png|alt=b4]]
 ###### Code for Order 4 BSpline
 ```
 CubicSpline cbs = new B-Spline(4);
@@ -15,7 +15,7 @@ double[] xnew = UtilMethods.linspace(0.0, 10.0, 201, true);
 double[] result = cbs.getValue(xnew);
 ```
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/splines/b5.png|alt=b5]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/splines/b5.png|alt=b5]]
 ###### Code for Order 5 B-Spline
 ```
 CubicSpline cbs = new BSpline(5);

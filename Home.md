@@ -60,7 +60,7 @@ This Wiki provides a guideline on using the different tools available in the lib
   + [Hilbert Transform](https://github.com/psambit9791/jdsp/wiki/Hilbert-Transform)
   + [Principal Component Analysis](https://github.com/psambit9791/jdsp/wiki/Principal-Component-Analysis)
 * **Speech**
-  - [Silence](https://github.com/psambit9791/jDSP/wiki/Silence)
+  - [Silence](https://github.com/psambit9791/jdsp/wiki/Silence)
 - Windowing
   + [Boxcar](https://github.com/psambit9791/jdsp/wiki/Boxcar-Window)
   + [General Cosine](https://github.com/psambit9791/jdsp/wiki/General-Cosine-Window)

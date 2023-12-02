@@ -17,7 +17,7 @@ Smooth sObj = new Smooth(data, 15, "rectangular");
 double[] ecgSignal = sObj.smoothSignal("same");
 ```
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/signal.png|alt=signal]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/peaks/signal.png|alt=signal]]
 
 ## Peak & Trough Detection
 
@@ -34,11 +34,11 @@ Peak out2 = fp.detectTroughs();
 int[] troughs = out2.getPeaks();
 ```
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/peaks_all.png|alt=peaks]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/peaks/peaks_all.png|alt=peaks]]
 
 ## Peak Properties & Filtering
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/peaks/filtered_peaks.png|alt=peaks]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/peaks/filtered_peaks.png|alt=peaks]]
 
 #### Peak Height
 

@@ -10,7 +10,7 @@ For "_poly_", the signal is raised to the provided power:
 [1, 2, 3, 4, 5, 6, 7, 8, 9]<sup>power</sup> + Gaussian Noise
 
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/detrend/detrend.png|alt=detrend]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/signal/detrend/detrend.png|alt=detrend]]
 
 
 #### Constant

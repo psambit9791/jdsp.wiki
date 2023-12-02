@@ -3,7 +3,7 @@ We apply the Principal Component Analysis on multi-dimensional data to reduce th
 
 ###### The examples provided here use triaxial raw data collected from an accelerometer and smoothed: 
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/transforms/pca/signal.png|alt=signal]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/pca/signal.png|alt=signal]]
 
 ###### CODE
 ```
@@ -13,4 +13,4 @@ double[][] output = p1.transform();
 ```
 
 #### PCA OUTPUT
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/transforms/pca/pca.png|alt=dft]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/pca/pca.png|alt=dft]]

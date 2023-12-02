@@ -3,7 +3,7 @@
 
 ## Normalised Least Mean Squares Adaptive Filter
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/adaptive/NLMS.png|alt=nlms]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/filters/adaptive/NLMS.png|alt=nlms]]
 
 The parameters for this filter are as follows:
 * Learning Rate (mu) ⇨ 1.0 [The learning rate to determine how fast the adaptive filter updates the filter weights]

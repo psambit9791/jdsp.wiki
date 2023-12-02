@@ -3,7 +3,7 @@
 
 ## Median Filter
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/median/median.png|alt=median]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/filters/median/median.png|alt=median]]
 
 The parameters for this filter are as follows:
 * Window Size ⇨ 7

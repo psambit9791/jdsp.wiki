@@ -107,7 +107,7 @@ double[][] out = UtilMethods.pseudoInverse(matrix);
 ```
 
 ###### Output: 
-![\begin{bmatrix} -0.639 & -0.167 & 0.306\\ -0.056 & 0.000 & 0.056\\ 0.528 & 0.167 & -0.194 \end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cbegin%7Bbmatrix%7D%20-0.639%20%26%20-0.167%20%26%200.306%5C%5C%20-0.056%20%26%200.000%20%26%200.056%5C%5C%200.528%20%26%200.167%20%26%20-0.194%20%5Cend%7Bbmatrix%7D)
+$\begin{bmatrix} -0.639 & -0.167 & 0.306\\ -0.056 & 0.000 & 0.056\\ 0.528 & 0.167 & -0.194 \end{bmatrix}$
 
 <br/>
 
@@ -121,8 +121,7 @@ double[][] out = UtilMethods.matrixMultiply(m1, m2);
 ```
 
 ###### Output: 
-![\begin{bmatrix} 30 & 36 & 42\\ 66 & 81 & 96\\ 102 & 126 & 150 \end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cbegin%7Bbmatrix%7D%2030%20%26%2036%20%26%2042%5C%5C%2066%20%26%2081%20%26%2096%5C%5C%20102%20%26%20126%20%26%20150%20%5Cend%7Bbmatrix%7D)
-
+$\begin{bmatrix} 30 & 36 & 42\\ 66 & 81 & 96\\ 102 & 126 & 150 \end{bmatrix}$
 <br/>
 
 ### Matrix Transpose
@@ -133,8 +132,9 @@ double[][] matrix = {{1.0, 2.0, 3.0}, {4.0, 5.0, 6.0}, {7.0, 8.0, 9.0}};
 double[][] out = UtilMethods.transpose(matrix);
 ```
 
-###### Output: 
-![\begin{bmatrix} 1 & 4 & 7\\ 2 & 5 & 8\\ 3 & 6 & 9 \end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cbegin%7Bbmatrix%7D%201%20%26%204%20%26%207%5C%5C%202%20%26%205%20%26%208%5C%5C%203%20%26%206%20%26%209%20%5Cend%7Bbmatrix%7D)
+###### Output:
+$\begin{bmatrix} 1 & 4 & 7\\ 2 & 5 & 8\\ 3 & 6 & 9 \end{bmatrix}$
+
 
 <br/>
 
@@ -148,7 +148,7 @@ double[][] out = UtilMethods.absoluteArray(m1);
 ```
 
 ###### Output: 
-![\begin{bmatrix} 1.22 & 3.41 & 0.22\\ 0.89 & 1.6 & 7.65\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cbegin%7Bbmatrix%7D%201.22%20%26%203.41%20%26%200.22%5C%5C%200.89%20%26%201.6%20%26%207.65%20%5Cend%7Bbmatrix%7D)
+$\begin{bmatrix} 1.22 & 3.41 & 0.22\\ 0.89 & 1.6 & 7.65\end{bmatrix}$
 
 <br/>
 
@@ -424,7 +424,7 @@ double[][] output = UtilMethods.toeplitz(c);
 ```
 
 ###### Output: 
-![\begin{bmatrix} 1 & 2 & 3 & 4\\ 2 & 1 & 2 & 3\\ 3 & 2 & 1 & 2\\ 4 & 3 & 2 & 1\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Bbmatrix%7D+1+%26+2+%26+3+%26+4%5C%5C+2+%26+1+%26+2+%26+3%5C%5C+3+%26+2+%26+1+%26+2%5C%5C+4+%26+3+%26+2+%26+1%5Cend%7Bbmatrix%7D)
+$\begin{bmatrix} 1 & 2 & 3 & 4\\ 2 & 1 & 2 & 3\\ 3 & 2 & 1 & 2\\ 4 & 3 & 2 & 1\end{bmatrix}$
 
 ###### Hankel Code
 ```
@@ -433,7 +433,7 @@ double[] r = {4, 7, 7, 8, 9};
 double[][] output = UtilMethods.hankel(c, r);
 ```
 ###### Output:
-![\begin{bmatrix} 1 & 2 & 3 & 4 & 7\\ 2 & 3 & 4 & 7 & 7\\ 3 & 4 & 7 & 7 & 8\\ 4 & 7 & 7 & 8 & 9\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Bbmatrix%7D+1+%26+2+%26+3+%26+4+%26+7%5C%5C+2+%26+3+%26+4+%26+7+%26+7%5C%5C+3+%26+4+%26+7+%26+7+%26+8%5C%5C+4+%26+7+%26+7+%26+8+%26+9%5Cend%7Bbmatrix%7D)
+$\begin{bmatrix} 1 & 2 & 3 & 4 & 7\\ 2 & 3 & 4 & 7 & 7\\ 3 & 4 & 7 & 7 & 8\\ 4 & 7 & 7 & 8 & 9\end{bmatrix}$
 <br/>
 
 
@@ -475,7 +475,7 @@ double[] out_arr = UtilMethods.chebyEval(x_arr, arr);
 These set of function allows operating on a RealMatrix at the element level. The operations are: multiplication, addition, subtraction and division. It operates in 3 modes: EBE (element-by-element) in which both matrices must have the same shape, Row-wise in which both matrices must have same number of columns and, Column-wise in which both matrices must have the same number of rows.
 
 ###### Input:
-![\begin{bmatrix} 1.0 & 2.0\\ 2.0 & 0.5\\ 3.0 & 4.0\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Bbmatrix%7D+1.0+%26+2.0%5C%5C+2.0+%26+0.5%5C%5C+3.0+%26+4.0%5Cend%7Bbmatrix%7D)
+$\begin{bmatrix} 1.0 & 2.0\\ 2.0 & 0.5\\ 3.0 & 4.0\end{bmatrix}$
 
 ###### Multiplication Code
 ```
@@ -491,11 +491,11 @@ RealMatrix out_col = UtilMethods.ebeMultiply(MatrixUtils.createRealMatrix(m1), M
 
 ###### Multiplication Output: 
 ###### EBE Output:
-![\begin{bmatrix} 1.0 & 4.0\\ 4.0 & 0.25\\ 9.0 & 16.0\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Bbmatrix%7D+1.0+%26+4.0%5C%5C+4.0+%26+0.25%5C%5C+9.0+%26+16.0%5Cend%7Bbmatrix%7D)
+$\begin{bmatrix} 1.0 & 4.0\\ 4.0 & 0.25\\ 9.0 & 16.0\end{bmatrix}$
 ###### Row-wise Output:
-![\begin{bmatrix} 0.5 & 2.0\\ 1.0 & 0.5\\ 1.5 & 4.0\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Bbmatrix%7D+0.5+%26+2.0%5C%5C+1.0+%26+0.5%5C%5C+1.5+%26+4.0%5Cend%7Bbmatrix%7D)
+$\begin{bmatrix} 0.5 & 2.0\\ 1.0 & 0.5\\ 1.5 & 4.0\end{bmatrix}$
 ###### Column-wise Output:
-![\begin{bmatrix} 0.5 & 1.0\\ 2.0 & 0.5\\ 6.0 & 8.0\end{bmatrix}](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Bbmatrix%7D+0.5+%26+1.0%5C%5C+2.0+%26+0.5%5C%5C+6.0+%26+8.0%5Cend%7Bbmatrix%7D)
+$\begin{bmatrix} 0.5 & 1.0\\ 2.0 & 0.5\\ 6.0 & 8.0\end{bmatrix}$
 
 
 ###### Addition Code

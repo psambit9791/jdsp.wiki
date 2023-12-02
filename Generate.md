@@ -13,7 +13,7 @@ The **Generate** class helps to generate waveforms for certain periodic function
 All the signals generated here have a **sampling frequency** of **100Hz** and **signal frequency** of **10Hz**.
 
 #### Sine Wave
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/sine.png|alt=sine]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/signal/generate/sine.png|alt=sine]]
 
 ###### Code
 ```
@@ -25,7 +25,7 @@ double[] out = gp.generateSineWave(f1);
 
 
 #### Cosine Wave
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/cosine.png|alt=cosine]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/signal/generate/cosine.png|alt=cosine]]
 
 ###### Code
 ```
@@ -36,7 +36,7 @@ double[] out = gp.generateCosineWave(f1);
 ```
 
 #### Square Wave
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/square.png|alt=square]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/signal/generate/square.png|alt=square]]
 
 ###### Code
 ```
@@ -47,7 +47,7 @@ double[] out = gp.generateSquareWave(f1);
 ```
 
 #### Sawtooth Signal
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/sawtooth_set.png|alt=sawtooth]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/signal/generate/sawtooth_set.png|alt=sawtooth]]
 
 ###### Code
 ```
@@ -60,7 +60,7 @@ double[] out_inv_sawtooth = gp.generateSawtooth(f1, 0); //Inverse Sawtooth
 ```
 
 #### Gaussian Pulse
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/gauss_pulse.png|alt=gaussianpulse]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/signal/generate/gauss_pulse.png|alt=gaussianpulse]]
 
 ###### Code
 ```
@@ -71,7 +71,7 @@ double[] out = gp.generateGaussianPulse(f1);
 ```
 
 #### Unit Impulse
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/unit_impulse.png|alt=unitimpulse]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/signal/generate/unit_impulse.png|alt=unitimpulse]]
 
 ###### Code
 ```
@@ -82,7 +82,7 @@ double[] out = gp.generateUnitImpulse(position);
 ```
 
 #### Morlet Wavelet
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/morlet.png|alt=morlet]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/signal/generate/morlet.png|alt=morlet]]
 
 ###### Code
 ```
@@ -95,7 +95,7 @@ double[] out = gp.generateMorlet(points, omega0, scaling);
 ```
 
 #### Ricker Wavelet
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/ricker.png|alt=ricker]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/signal/generate/ricker.png|alt=ricker]]
 
 ###### Code
 ```
@@ -107,7 +107,7 @@ double[] out = gp.generateRicker(points, width);
 ```
 
 #### Paul Wavelet
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/paul.png|alt=paul]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/signal/generate/paul.png|alt=paul]]
 
 ###### Code
 ```
@@ -119,7 +119,7 @@ double[] out = gp.generatePaul(order, width);
 ```
 
 #### Chirp Signal
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/signal/generate/chirp.png|alt=chirp]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/signal/generate/chirp.png|alt=chirp]]
 
 ###### Code
 ```

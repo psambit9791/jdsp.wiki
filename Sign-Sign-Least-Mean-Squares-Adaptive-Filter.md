@@ -3,7 +3,7 @@
 
 ## Sign-Sign Least Mean Squares Adaptive Filter
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/adaptive/SSLMS.png|alt=sslms]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/filters/adaptive/SSLMS.png|alt=sslms]]
 
 The parameters for this filter are as follows:
 * Learning Rate (mu) ⇨ 0.25 [The learning rate to determine how fast the adaptive filter updates the filter weights]

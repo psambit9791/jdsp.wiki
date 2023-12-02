@@ -3,7 +3,7 @@
 
 ## Savitzky–Golay Filter
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/savgol/savgol.png|alt=savgol]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/filters/savgol/savgol.png|alt=savgol]]
 
 The parameters for this filter are as follows:
 * Mode ⇨ [pad | **signal** | pad]

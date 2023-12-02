@@ -1,9 +1,9 @@
 ###### The examples provided here use this signal: 
-![cos(2\pi\times0.5t) + 0.2sin(2\pi\times2.5t+0.1) + 0.2sin(2\pi\times15.3t) + 0.1sin(2\pi\times16.7t + 0.1) + 0.1sin(2\pi\times23.45t+0.8)](https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+cos%282%5Cpi%5Ctimes0.5t%29+%2B+0.2sin%282%5Cpi%5Ctimes2.5t%2B0.1%29+%2B+0.2sin%282%5Cpi%5Ctimes15.3t%29+%2B+0.1sin%282%5Cpi%5Ctimes16.7t+%2B+0.1%29+%2B+0.1sin%282%5Cpi%5Ctimes23.45t%2B0.8%29)
+$\cos(2\pi\times0.5t) + 0.2\sin(2\pi\times2.5t+0.1) + 0.2\sin(2\pi\times15.3t) + 0.1\sin(2\pi\times16.7t + 0.1) + 0.1\sin(2\pi\times23.45t+0.8)$
 
 ## FIRLS
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/firls/firls.png|alt=firls]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/filters/firls/firls.png|alt=firls]]
 
 
 The parameters for this filter are as follows:

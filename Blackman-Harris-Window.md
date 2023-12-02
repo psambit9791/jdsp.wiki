@@ -1,4 +1,4 @@
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/windows/blackmanharris.png|alt=blackmanharris]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/windows/blackmanharris.png|alt=blackmanharris]]
 
 Symmetricity parameter is a boolean with the following effect:
   - ***TRUE*** : generates a symmetric window, for use in filter design

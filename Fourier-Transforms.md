@@ -9,9 +9,9 @@ In this library, we are able to get all 4 variations:
 * Complex Signal
 
 ###### The examples provided here use this signal: 
-![\sin(40\pi t) + \frac{1}{2}\sin(400\pi t)](https://render.githubusercontent.com/render/math?math=%5Csin(40%5Cpi%20t)%20%2B%20%5Cfrac%7B1%7D%7B2%7D%5Csin(400%5Cpi%20t))
+$\sin(40\pi t) + \frac{1}{2}\sin(400\pi t)$
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/transforms/dft/signal.png|alt=signal]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/dft/signal.png|alt=signal]]
 
 ###### CODE
 ```
@@ -21,7 +21,7 @@ _Fourier dft = new FastFourier(signal); //Works well for longer signals (>200 po
 dft.transform();
 ```
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/transforms/dft/dft.png|alt=dft]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/dft/dft.png|alt=dft]]
 
 ###### CODE
 ```
@@ -55,9 +55,9 @@ In this library, the IDFT works in 2 modes:
 * For a complex sequence
 
 ###### In the examples provided here the source signal is: 
-![\sin(40\pi t) + \frac{1}{2}\sin(400\pi t)](https://render.githubusercontent.com/render/math?math=%5Csin(40%5Cpi%20t)%20%2B%20%5Cfrac%7B1%7D%7B2%7D%5Csin(400%5Cpi%20t))
+$\sin(40\pi t) + \frac{1}{2}\sin(400\pi t)$
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/transforms/idft/sequence.png|alt=sequence]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/idft/sequence.png|alt=sequence]]
 
 ###### CODE
 ```
@@ -75,6 +75,6 @@ double[] outAbsolute = idft.getMagnitude(); //To get the absolute value of the c
 double[][] out = idft.getComplex2D(); // To get the complex signal
 ```
 
-The image shows the plot of the complex output. As you can see, the real component represents the original signal: ![\sin(40\pi t) + \frac{1}{2}\sin(400\pi t)](https://render.githubusercontent.com/render/math?math=%5Csin(40%5Cpi%20t)%20%2B%20%5Cfrac%7B1%7D%7B2%7D%5Csin(400%5Cpi%20t))
+The image shows the plot of the complex output. As you can see, the real component represents the original signal: $\sin(40\pi t) + \frac{1}{2}\sin(400\pi t)$
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/transforms/idft/idft.png|alt=idft]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/idft/idft.png|alt=idft]]

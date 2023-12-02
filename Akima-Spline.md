@@ -1,4 +1,4 @@
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/splines/akima.png|alt=akima]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/splines/akima.png|alt=akima]]
 
 Constructs an Akima Spline using continuously differentiable sub-spline built from piecewise cubic polynomials.
 The output for a spline with 201 points for a signal with 41 points is shown in the image.

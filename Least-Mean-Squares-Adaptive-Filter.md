@@ -3,7 +3,7 @@
 
 ## Least Mean Squares Adaptive Filter
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/adaptive/LMS.png|alt=lms]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/filters/adaptive/LMS.png|alt=lms]]
 
 The parameters for this filter are as follows:
 * Learning Rate (mu) ⇨ 0.1 [The learning rate to determine how fast the adaptive filter updates the filter weights]

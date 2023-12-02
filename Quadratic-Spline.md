@@ -1,4 +1,4 @@
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/splines/b2.png|alt=quadratic]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/splines/b2.png|alt=quadratic]]
 
 The cubic spline is a B-spline of order 2. JDSP provides the QuadraticSpline class as a child class of BSpline.
 The output for a spline with 201 points for a signal with 41 points is shown in the image.

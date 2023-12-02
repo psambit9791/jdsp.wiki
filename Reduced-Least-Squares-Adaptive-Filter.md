@@ -3,7 +3,7 @@
 
 ## Reduced Least Squares Adaptive Filter
 
-[[https://github.com/psambit9791/jDSP/blob/master/res/wiki/filters/adaptive/RLS.png|alt=rls]]
+[[https://github.com/psambit9791/jdsp/blob/master/res/wiki/filters/adaptive/RLS.png|alt=rls]]
 
 The parameters for this filter are as follows:
 * Learning Rate (mu) ⇨ 0.5 [The learning rate to determine how fast the adaptive filter updates the filter weights]
