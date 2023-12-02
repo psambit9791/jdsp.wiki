@@ -106,8 +106,10 @@ double[][] matrix = {{1.0, 2.0, 3.0}, {4.0, 5.0, 6.0}, {7.0, 8.0, 9.0}};
 double[][] out = UtilMethods.pseudoInverse(matrix);
 ```
 
-###### Output: 
+###### Output:
+```math
 $\begin{bmatrix} -0.639 & -0.167 & 0.306\\ -0.056 & 0.000 & 0.056\\ 0.528 & 0.167 & -0.194 \end{bmatrix}$
+```
 
 <br/>
 
@@ -121,7 +123,9 @@ double[][] out = UtilMethods.matrixMultiply(m1, m2);
 ```
 
 ###### Output: 
+```math
 $\begin{bmatrix} 30 & 36 & 42\\ 66 & 81 & 96\\ 102 & 126 & 150 \end{bmatrix}$
+```
 <br/>
 
 ### Matrix Transpose
@@ -133,8 +137,9 @@ double[][] out = UtilMethods.transpose(matrix);
 ```
 
 ###### Output:
+```math
 $\begin{bmatrix} 1 & 4 & 7\\ 2 & 5 & 8\\ 3 & 6 & 9 \end{bmatrix}$
-
+```
 
 <br/>
 
@@ -147,9 +152,10 @@ double[][] m1 = {{1.22, -3.41, -0.22}, {-0.89, 1.6, 7.65}};
 double[][] out = UtilMethods.absoluteArray(m1);
 ```
 
-###### Output: 
+###### Output:
+```math
 $\begin{bmatrix} 1.22 & 3.41 & 0.22\\ 0.89 & 1.6 & 7.65\end{bmatrix}$
-
+```
 <br/>
 
 ### Padding Array
@@ -423,8 +429,10 @@ double[] c = {1,2,3,4};
 double[][] output = UtilMethods.toeplitz(c);
 ```
 
-###### Output: 
+###### Output:
+```math
 $\begin{bmatrix} 1 & 2 & 3 & 4\\ 2 & 1 & 2 & 3\\ 3 & 2 & 1 & 2\\ 4 & 3 & 2 & 1\end{bmatrix}$
+```
 
 ###### Hankel Code
 ```
@@ -433,7 +441,9 @@ double[] r = {4, 7, 7, 8, 9};
 double[][] output = UtilMethods.hankel(c, r);
 ```
 ###### Output:
+```math
 $\begin{bmatrix} 1 & 2 & 3 & 4 & 7\\ 2 & 3 & 4 & 7 & 7\\ 3 & 4 & 7 & 7 & 8\\ 4 & 7 & 7 & 8 & 9\end{bmatrix}$
+```
 <br/>
 
 
@@ -475,7 +485,9 @@ double[] out_arr = UtilMethods.chebyEval(x_arr, arr);
 These set of function allows operating on a RealMatrix at the element level. The operations are: multiplication, addition, subtraction and division. It operates in 3 modes: EBE (element-by-element) in which both matrices must have the same shape, Row-wise in which both matrices must have same number of columns and, Column-wise in which both matrices must have the same number of rows.
 
 ###### Input:
+```math
 $\begin{bmatrix} 1.0 & 2.0\\ 2.0 & 0.5\\ 3.0 & 4.0\end{bmatrix}$
+```
 
 ###### Multiplication Code
 ```
@@ -491,11 +503,17 @@ RealMatrix out_col = UtilMethods.ebeMultiply(MatrixUtils.createRealMatrix(m1), M
 
 ###### Multiplication Output: 
 ###### EBE Output:
+```math
 $\begin{bmatrix} 1.0 & 4.0\\ 4.0 & 0.25\\ 9.0 & 16.0\end{bmatrix}$
+```
 ###### Row-wise Output:
+```math
 $\begin{bmatrix} 0.5 & 2.0\\ 1.0 & 0.5\\ 1.5 & 4.0\end{bmatrix}$
+```
 ###### Column-wise Output:
+```math
 $\begin{bmatrix} 0.5 & 1.0\\ 2.0 & 0.5\\ 6.0 & 8.0\end{bmatrix}$
+```
 
 
 ###### Addition Code
