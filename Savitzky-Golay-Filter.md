@@ -1,5 +1,6 @@
 ###### The examples provided here use a randomly generated signal.
 
+The default operating mode is set to **interp** which uses a least squares polynomial fit on the last 'window_length' values to evaluate the extensions on the extremities.x
 
 ## Savitzky–Golay Filter
 
@@ -7,6 +8,7 @@
 
 The parameters for this filter are as follows:
 * Mode ⇨ [pad | **signal** | pad]
+  - "interp": *fitted polynomial* | **1  2  3  4  5  6  7  8** | *fitted polynomial*
   - "mirror": 4  3  2 | **1  2  3  4  5  6  7  8** | 7  6  5
   - "constant": 0  0  0 | **1  2  3  4  5  6  7  8** | 0  0  0
   - "nearest": 1  1  1 | **1  2  3  4  5  6  7  8** | 8  8  8
@@ -18,7 +20,7 @@ The parameters for this filter are as follows:
 
 ###### Code
 ```
-String mode = "mirror" //can be any of the operating modes described above
+String mode = "interp" //can be any of the operating modes described above
 int windowSize = 5; //can be anything less than length of signal  
 int polyOrder = 2; //Order of the polynomial used to generate coefficients
 int deriv = 0; // Order of derivative

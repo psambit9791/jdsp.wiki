@@ -36,10 +36,13 @@
   - [Spike Detection and Filtering](https://github.com/psambit9791/jdsp/wiki/Spike-Detection-and-Filtering)
 * **Transformations**
   - [Fourier Transforms](https://github.com/psambit9791/jdsp/wiki/Fourier-Transforms)
+  - [Sine Transforms](https://github.com/psambit9791/jdsp/wiki/Sine-Transforms)
+  - [Cosine Transforms](https://github.com/psambit9791/jdsp/wiki/Cosine-Transforms)
   - [Short-Time Fourier Transforms](https://github.com/psambit9791/jdsp/wiki/Short-Time-Fourier-Transforms)
   - [Continuous Wavelet Transforms](https://github.com/psambit9791/jdsp/wiki/Continuous-Wavelet-Transforms)
   - [Hilbert Transform](https://github.com/psambit9791/jdsp/wiki/Hilbert-Transform)
   - [Principal Component Analysis](https://github.com/psambit9791/jdsp/wiki/Principal-Component-Analysis)
+  - [Independent Component Analysis](https://github.com/psambit9791/jdsp/wiki/Independent-Component-Analysis)
 * **Speech**
   - [Silence](https://github.com/psambit9791/jdsp/wiki/Silence)
 * **Windowing**
