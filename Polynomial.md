@@ -49,3 +49,18 @@ double[] out = Polynomial.polyder(coeffs, deriv_order);
 
 ###### Output: 
 For the polynomial function $6x^3 + 3x^2 + x + 1$, the $2^{nd}$ order derivative is $[36, 6]$ which corresponds to $36x + 6$ 
+
+
+### Polynomial Anti-Derivative
+Given a polynomial function, calculate its anti-derivative.
+
+##### CODE
+```
+double[] coeffs = {140, 390, 80, 110};
+double[] constants = {17, 34};
+int anti_deriv_order = 2;
+double[] out = Polynomial.polyint(coeffs, deriv_order, constants);
+```
+
+###### Output: 
+For the polynomial function $140x^3 + 390x^2 + 80x + 110$, the $2^{nd}$ order anti-derivative is $[7.0, 32.5, 13.33, 55, 17, 34]$ which corresponds to $7x^5 + 32.5x^4 + 13.33x^3 + 55x^2 + 17x + 34$ 
