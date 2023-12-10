@@ -94,7 +94,7 @@ int[] arrayThree = r1.randomInt3D(new int[]{2, 2, 2}, 5, 10);
 Sample: 
 
 ```math
-9.31
+5
 ```
 
 Array One: 
