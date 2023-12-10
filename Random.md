@@ -24,11 +24,17 @@ double[] arrayThree = r1.randomNormal3D(new int[]{2, 2, 2});
 
 ###### Output:
 
-Sample: 9.31
+Sample:
+
+```math
+9.31
+```
 
 Array One: 
 
+```math
 [11.94, 10.01, 9.37, 9.55]
+```
 
 Array Two:
 
@@ -52,11 +58,17 @@ double[] arrayThree = r1.randomDouble3D(new int[]{2, 2, 2});
 
 ###### Output:
 
-Sample: 0.39
+Sample:
+
+```math
+0.39
+```
 
 Array One: 
 
+```math
 [0.73, 0.68, 0.31, 0.28]
+```
 
 Array Two:
 
@@ -79,11 +91,17 @@ int[] arrayThree = r1.randomInt3D(new int[]{2, 2, 2}, 5, 10);
 
 ###### Output:
 
-Sample: 9.31
+Sample: 
+
+```math
+9.31
+```
 
 Array One: 
 
+```math
 [7, 8, 5, 7]
+```
 
 Array Two:
 
