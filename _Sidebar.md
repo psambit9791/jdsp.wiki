@@ -71,6 +71,6 @@
   - [WAV File](https://github.com/psambit9791/jdsp/wiki/WAV-File-IO)
   - [CSV File](https://github.com/psambit9791/jdsp/wiki/CSV-File-IO)
 * [**Utilities**](https://github.com/psambit9791/jdsp/wiki/Utilities)
-- [**Polynomial**](https://github.com/psambit9791/jdsp/wiki/Polynomial)
-- [**Random**](https://github.com/psambit9791/jdsp/wiki/Random)
+* [**Polynomial**](https://github.com/psambit9791/jdsp/wiki/Polynomial)
+* [**Random**](https://github.com/psambit9791/jdsp/wiki/Random)
 * [**Plotting**](https://github.com/psambit9791/jdsp/wiki/Plotting)
