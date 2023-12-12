@@ -73,7 +73,7 @@ double[] out = f1.getMagnitude();
 
 Inverse Cosine Transforms are used to recover the original signal from a Cosine Transformed signal. Similar to Cosine Transform, JDSP provides InverseDiscreteCosine and InverseFastCosine; to be used with DiscreteCosine and FastCosine respectively.
 
-If the normalisation is set to *ORTHOGONAL*, the output of the the inverse cosine is in the same scale as the original signal. If not, the scale may change.
+If the normalisation is set to *ORTHOGONAL*, the output of the the inverse transform is in the same scale as the original signal. If not, the scale may change.
 
 
 ###### The examples provided here use this as the original signal: 

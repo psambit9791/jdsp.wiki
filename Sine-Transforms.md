@@ -71,7 +71,7 @@ double[] out = f1.getMagnitude();
 
 Inverse Sine Transforms are used to recover the original signal from a Sine Transformed signal. Similar to Sine Transform, JDSP provides InverseDiscreteSine and InverseFastSine; to be used with DiscreteSine and FastSine respectively.
 
-If the normalisation is set to *ORTHOGONAL*, the output of the the inverse cosine is in the same scale as the original signal. If not, the scale may change.
+If the normalisation is set to *ORTHOGONAL*, the output of the the inverse transform is in the same scale as the original signal. If not, the scale may change.
 
 
 ###### The examples provided here use this as the original signal: 
