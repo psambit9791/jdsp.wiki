@@ -21,19 +21,19 @@ DiscreteCosine dct = new DiscreteCosine(signal); //signal is a double[]
 
 // Type 1 
 dct.transform(1);
-double[] outputType1 = dct.getMagintude()
+double[] outputType1 = dct.getOutput()
 
 // Type 2 
 dct.transform(2);
-double[] outputType2 = dct.getMagintude()
+double[] outputType2 = dct.getOutput()
 
 // Type 3
 dct.transform(3);
-double[] outputType3 = dct.getMagintude()
+double[] outputType3 = dct.getOutput()
 
 // Type 4
 dct.transform(4);
-double[] outputType4 = dct.getMagintude()
+double[] outputType4 = dct.getOutput()
 ```
 
 Fast Cosine Transform is a more efficient implementation but only exists for Type 1 Transform. *This acts as a wrapper on top of Apache Math 3's implementation of FastCosineTransformer*
@@ -53,7 +53,7 @@ If using DCT, we can use all types 1 to 4, while performing the transformation:
 ```
 DiscreteCosine dct = new DiscreteCosine(signal, DiscreteCosine.Normalization.ORTHOGONAL); //signal is a double[]
 dct.transform(1); // Type can be 1, 2, 3 or 4
-double[] outputType1 = dct.getMagintude()
+double[] outputType1 = dct.getOutput()
 ```
 
 Fast Cosine Transform is a more efficient implementation but only exists for Type 1 Transform. *This acts as a wrapper on top of Apache Math 3's implementation of FastCosineTransformer*
@@ -90,7 +90,7 @@ For this example, we will try and perform the forward and inverse transform to s
 ```
 DiscreteCosine dct = new DiscreteCosine(original_signal); //original_signal is a double[]
 dct.transform(1); // Type can be 1, 2, 3 or 4
-double[] outputType1 = dct.getMagintude()
+double[] outputType1 = dct.getOutput()
 
 InverseDiscreteCosine idct = new InverseDiscreteCosine(this.signal1);
 idct.transform(1); // Must be the same as the type used for DCT
@@ -118,7 +118,7 @@ double[] reconstructed = if1.getOutput();
 ```
 DiscreteCosine dct = new DiscreteCosine(original_signal, DiscreteCosine.Normalization.ORTHOGONAL); //original_signal is a double[]
 dct.transform(1); // Type can be 1, 2, 3 or 4
-double[] outputType1 = dct.getMagintude()
+double[] outputType1 = dct.getOutput()
 
 InverseDiscreteCosine idct = new InverseDiscreteCosine(outputType1, InverseDiscreteCosine.Normalization.ORTHOGONAL);
 idct.transform(1); // Must be the same as the type used for DCT

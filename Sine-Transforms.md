@@ -21,19 +21,19 @@ DiscreteSine dst = new DiscreteSine(signal); //signal is a double[]
 
 // Type 1 
 dst.transform(1);
-double[] outputType1 = dst.getMagintude()
+double[] outputType1 = dst.getOutput()
 
 // Type 2 
 dst.transform(2);
-double[] outputType2 = dst.getMagintude()
+double[] outputType2 = dst.getOutput()
 
 // Type 3
 dst.transform(3);
-double[] outputType3 = dst.getMagintude()
+double[] outputType3 = dst.getOutput()
 
 // Type 4
 dst.transform(4);
-double[] outputType4 = dct.getMagintude()
+double[] outputType4 = dct.getOutput()
 ```
 
 Fast Cosine Transform is a more efficient implementation but only exists for Type 1 Transform. *This acts as a wrapper on top of Apache Math 3's implementation of FastCosineTransformer*
@@ -51,7 +51,7 @@ double[] out = f1.getOutput();
 ```
 DiscreteSine dst = new DiscreteSine(signal, DiscreteSine.Normalization.ORTHOGONAL); //signal is a double[]
 dst.transform(1); // Type can be 1, 2, 3 or 4
-double[] outputType1 = dst.getMagintude()
+double[] outputType1 = dst.getOutput()
 ```
 
 Fast Sine Transform is again limited to Type 1.
@@ -88,7 +88,7 @@ For this example, we will try and perform the forward and inverse transform to s
 ```
 DiscreteSine dst = new DiscreteSine(original_signal); //original_signal is a double[]
 dst.transform(1); // Type can be 1, 2, 3 or 4
-double[] outputType1 = dst.getMagintude()
+double[] outputType1 = dst.getOutput()
 
 InverseDiscreteSine idst = new InverseDiscreteSine(outputType1);
 idst.transform(1); // Must be the same as the type used for DST
@@ -116,7 +116,7 @@ double[] reconstructed = if1.getOutput();
 ```
 DiscreteSine dst = new DiscreteSine(original_signal, DiscreteSine.Normalization.ORTHOGONAL); //original_signal is a double[]
 dst.transform(1); // Type can be 1, 2, 3 or 4
-double[] outputType1 = dst.getMagintude()
+double[] outputType1 = dst.getOutput()
 
 InverseDiscreteSine idst = new InverseDiscreteSine(outputType1, InverseDiscreteSine.Normalization.ORTHOGONAL);
 idst.transform(1); // Must be the same as the type used for DST
