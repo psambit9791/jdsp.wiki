@@ -41,7 +41,7 @@ Fast Cosine Transform is a more efficient implementation but only exists for Typ
 ```
 FastCosine f1 = new FastCosine(signal); //signal is a double[]
 f1.transform();
-double[] out = f1.getMagnitude();
+double[] out = f1.getOutput();
 ```
 
 [[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/dct/dct_standard.png|alt=dft]]
@@ -61,7 +61,7 @@ Fast Cosine Transform is a more efficient implementation but only exists for Typ
 ```
 FastCosine f1 = new FastCosine(signal, FastCosine.Normalization.ORTHOGONAL); //signal is a double[]
 f1.transform();
-double[] out = f1.getMagnitude();
+double[] out = f1.getOutput();
 ```
 
 [[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/dct/dct_ortho.png|alt=dft]]
@@ -94,7 +94,7 @@ double[] outputType1 = dct.getMagintude()
 
 InverseDiscreteCosine idct = new InverseDiscreteCosine(this.signal1);
 idct.transform(1); // Must be the same as the type used for DCT
-double[] recovered_signal = idct.getMagnitude();
+double[] recovered_signal = idct.getOutput();
 ```
 
 If using InverseFastCosine, we can only use the Type 1 transform.
@@ -102,11 +102,11 @@ If using InverseFastCosine, we can only use the Type 1 transform.
 ```
 FastCosine f1 = new FastCosine(original_signal); //original_signal is a double[]
 f1.transform();
-double[] out = f1.getMagnitude();
+double[] out = f1.getOutput();
 
 InverseFastCosine if1 = new InverseFastCosine(out);
 if1.transform();
-double[] reconstructed = if1.getMagnitude();
+double[] reconstructed = if1.getOutput();
 ```
 
 [[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/idct/idct_standard.png|alt=dft]]
@@ -122,7 +122,7 @@ double[] outputType1 = dct.getMagintude()
 
 InverseDiscreteCosine idct = new InverseDiscreteCosine(outputType1, InverseDiscreteCosine.Normalization.ORTHOGONAL);
 idct.transform(1); // Must be the same as the type used for DCT
-double[] recovered_signal = idct.getMagnitude();
+double[] recovered_signal = idct.getOutput();
 ```
 
 If using InverseFastCosine, we can only use the Type 1 transform.
@@ -130,11 +130,11 @@ If using InverseFastCosine, we can only use the Type 1 transform.
 ```
 FastCosine f1 = new FastCosine(original_signal, FastCosine.Normalization.ORTHOGONAL); //original_signal is a double[]
 f1.transform();
-double[] out = f1.getMagnitude();
+double[] out = f1.getOutput();
 
 InverseFastCosine if1 = new InverseFastCosine(out, InverseFastCosine.Normalization.ORTHOGONAL);
 if1.transform();
-double[] reconstructed = if1.getMagnitude();
+double[] reconstructed = if1.getOutput();
 ```
 
 [[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/idct/idct_ortho.png|alt=dft]]

@@ -41,7 +41,7 @@ Fast Cosine Transform is a more efficient implementation but only exists for Typ
 ```
 FastSine f1 = new FastSine(signal); //signal is a double[]
 f1.transform();
-double[] out = f1.getMagnitude();
+double[] out = f1.getOutput();
 ```
 
 [[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/dst/dst_standard.png|alt=dft]]
@@ -59,7 +59,7 @@ Fast Sine Transform is again limited to Type 1.
 ```
 FastSine f1 = new FastSine(signal, FastSine.Normalization.ORTHOGONAL); //signal is a double[]
 f1.transform();
-double[] out = f1.getMagnitude();
+double[] out = f1.getOutput();
 ```
 
 [[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/dst/dst_ortho.png|alt=dft]]
@@ -92,7 +92,7 @@ double[] outputType1 = dst.getMagintude()
 
 InverseDiscreteSine idst = new InverseDiscreteSine(outputType1);
 idst.transform(1); // Must be the same as the type used for DST
-double[] recovered_signal = idst.getMagnitude();
+double[] recovered_signal = idst.getOutput();
 ```
 
 If using InverseFastSine, we can only use the Type 1 transform.
@@ -100,11 +100,11 @@ If using InverseFastSine, we can only use the Type 1 transform.
 ```
 FastSine f1 = new FastSine(original_signal); //original_signal is a double[]
 f1.transform();
-double[] out = f1.getMagnitude();
+double[] out = f1.getOutput();
 
 InverseFastSine if1 = new InverseFastSine(out);
 if1.transform();
-double[] reconstructed = if1.getMagnitude();
+double[] reconstructed = if1.getOutput();
 ```
 
 [[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/idst/idst_standard.png|alt=dft]]
@@ -120,7 +120,7 @@ double[] outputType1 = dst.getMagintude()
 
 InverseDiscreteSine idst = new InverseDiscreteSine(outputType1, InverseDiscreteSine.Normalization.ORTHOGONAL);
 idst.transform(1); // Must be the same as the type used for DST
-double[] recovered_signal = idst.getMagnitude();
+double[] recovered_signal = idst.getOutput();
 ```
 
 If using InverseFastSine, we can only use the Type 1 transform.
@@ -128,11 +128,11 @@ If using InverseFastSine, we can only use the Type 1 transform.
 ```
 FastSine f1 = new FastSine(original_signal, FastSine.Normalization.ORTHOGONAL); //original_signal is a double[]
 f1.transform();
-double[] out = f1.getMagnitude();
+double[] out = f1.getOutput();
 
 InverseFastSine if1 = new InverseFastSine(out, InverseFastSine.Normalization.ORTHOGONAL);
 if1.transform();
-double[] reconstructed = if1.getMagnitude();
+double[] reconstructed = if1.getOutput();
 ```
 
 [[https://github.com/psambit9791/jdsp/blob/master/res/wiki/transforms/idst/idst_ortho.png|alt=dft]]
