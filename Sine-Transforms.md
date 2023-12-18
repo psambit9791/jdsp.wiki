@@ -21,6 +21,8 @@ DiscreteSine dst = new DiscreteSine(signal); //signal is a double[]
 
 // Type 1 
 dst.transform(1);
+// OR
+dst.transform();
 double[] outputType1 = dst.getOutput()
 
 // Type 2 

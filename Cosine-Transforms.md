@@ -21,6 +21,8 @@ DiscreteCosine dct = new DiscreteCosine(signal); //signal is a double[]
 
 // Type 1 
 dct.transform(1);
+// OR
+dct.transform();
 double[] outputType1 = dct.getOutput()
 
 // Type 2 
