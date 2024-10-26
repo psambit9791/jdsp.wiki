@@ -141,7 +141,7 @@ Performs autocorrelation using the cross-correlation process.
 ###### Code
 ```
 CrossCorrelation cc = new CrossCorrelation(signal);
-double[] out = cc.crossCorrelate(mode); //Or use fastCrossCorrelate(mode)
+double[] out = cc.crossCorrelate(mode); //Or use cc.fastCrossCorrelate(mode)
 ```  
 
 ###### Output: [0, 18, 90, 74, 52, 77, 110, 247, 110, 77, 52, 74, 90, 18, 0]
